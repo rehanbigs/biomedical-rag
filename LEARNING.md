@@ -6,19 +6,19 @@ each stage*, and how we work together so that the code in this repo is yours.
 
 ## How we work
 
-1. **You write every `.py` file in `src/`.** I create the file with a
-   docstring full of TODOs, the imports you'll need, and the one or two
-   non-obvious hints. The logic is yours.
-2. **I will not hand you a finished implementation** unless you ask for it
-   explicitly after trying. If you're stuck, tell me what you tried and what
-   happened — a wrong attempt is far more useful to debug than a blank file.
-3. **Before each stage** I give you the prerequisite concepts below, the video
-   to watch, and a 3-question gate.
-4. **You must pass the gate out loud** before the next stage. If you can't
-   explain it without notes, you haven't learned it yet — and these are the
-   exact questions interviewers ask.
-5. **Commit at the end of every stage.** Nine commits that each say what
-   landed tells a much better story on GitHub than one dump at the end.
+Updated 2026-11-29: the deadline is a few days, so the split changed.
+
+1. **Claude writes the code in `src/`**, one stage at a time, with comments
+   that explain *why* each step exists, not only what it does.
+2. **After each stage you run it yourself**, read the file top to bottom, and
+   get a walkthrough of anything unclear.
+3. **You must pass the gate out loud** before the next stage. If you can't
+   explain it without notes, you don't own the code yet, and these are the
+   exact questions interviewers ask about a project on your CV.
+4. **Commit at the end of every stage**, so the history shows what each stage added.
+
+Local env: `conda activate fsdl-text-recognizer-2022` (reused, with the
+missing packages added).
 
 ## Stage gates
 

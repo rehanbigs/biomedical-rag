@@ -42,7 +42,8 @@ question
 ## Setup
 
 ```bash
-conda activate langchain-rag
+conda create -n biomedical-rag python=3.10 -y && conda activate biomedical-rag
+pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 
 cp .env.example .env     # then paste your free Groq API key into .env

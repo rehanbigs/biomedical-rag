@@ -1,4 +1,4 @@
-"""Shared paths and settings. Boilerplate - you don't need to change this.
+"""Shared paths and settings: the one place every other file reads constants from.
 
 Everything else in src/ imports from here so there is one place that knows
 where data lives and which LLM to call.
@@ -41,5 +41,28 @@ LLM_MODEL = os.getenv("LLM_MODEL", "qwen/qwen3.8-27b")
 # Judge (Stage 7): a DIFFERENT model family from the generator, so it isn't
 # grading its own writing. Separate model = separate Groq rate-limit quota.
 JUDGE_MODEL = os.getenv("JUDGE_MODEL", "openai/gpt-oss-20b")
-LLM_CACHE_PATH = DATA_DIR / "llm_cache.json"  # every response cached: reruns cost 0 calls
+LLM_CACHE_PATH = DATA_DIR / "llm_cache.sqlite"  # every response cached: reruns cost 0 calls
 LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://api.groq.com/openai/v1")
+# Input guardrail classifier (tiny, 86M params): scores prompt-injection risk.
+GUARD_MODEL = os.getenv("GUARD_MODEL", "meta-llama/llama-prompt-guard-2-86m")
+# Groq free tier: 8,000 tokens/minute per model. The client paces itself
+# below this so we never burn calls on 429 "rate limited" errors.
+LLM_TOKENS_PER_MINUTE = int(os.getenv("LLM_TOKENS_PER_MINUTE", "7000"))
+
+# --- Retrieval (Stages 2-6) ---
+CANDIDATES_K = 50       # each retriever returns this many before fusion
+FINAL_K = 5             # passages that go into the prompt
+RRF_K = 60              # Reciprocal Rank Fusion constant (from the original paper)
+BM25_K1 = 1.5           # term-frequency saturation
+BM25_B = 0.75           # document-length normalisation strength
+
+# --- Guardrails (Stage 5) ---
+MAX_QUESTION_CHARS = 500        # longer inputs are rejected before any model call
+MIN_DENSE_SCORE = 0.30          # best cosine below this -> "not in my corpus", no LLM call
+INJECTION_THRESHOLD = 0.50      # prompt-guard score above this -> block
+
+# --- API auth (Stage 9). Override JWT_SECRET in .env for anything real. ---
+JWT_SECRET = os.getenv("JWT_SECRET", "dev-only-change-me")
+JWT_ALGORITHM = "HS256"
+ACCESS_TOKEN_MINUTES = 30
+RATE_LIMIT_PER_MINUTE = int(os.getenv("RATE_LIMIT_PER_MINUTE", "10"))

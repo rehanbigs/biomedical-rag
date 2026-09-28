@@ -35,5 +35,11 @@ EMBED_MODEL = "all-MiniLM-L6-v2"            # 384-dimensional vectors
 
 # --- LLM (Stage 5+). Set these in .env, not here. ---
 LLM_API_KEY = os.getenv("GROQ_API_KEY", "")
-LLM_MODEL = os.getenv("LLM_MODEL", "llama-3.1-8b-instant")
+# Generator: small, cheap, no hidden reasoning tokens, cites as plain [id].
+# (llama-3.1-8b-instant was retired from Groq; checked 2026-11-29.)
+LLM_MODEL = os.getenv("LLM_MODEL", "qwen/qwen3.8-27b")
+# Judge (Stage 7): a DIFFERENT model family from the generator, so it isn't
+# grading its own writing. Separate model = separate Groq rate-limit quota.
+JUDGE_MODEL = os.getenv("JUDGE_MODEL", "openai/gpt-oss-20b")
+LLM_CACHE_PATH = DATA_DIR / "llm_cache.json"  # every response cached: reruns cost 0 calls
 LLM_BASE_URL = os.getenv("LLM_BASE_URL", "https://api.groq.com/openai/v1")

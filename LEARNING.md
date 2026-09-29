@@ -1,5 +1,7 @@
 # Learning guide
 
+> **Start with [docs/WALKTHROUGH.md](docs/WALKTHROUGH.md)**: the phase-by-phase study guide with results and model answers.
+
 The roadmap (`Biomedical RAG Project Study Roadmap.md`) tells you *what to
 build*. This file tells you *what you need to already understand walking into
 each stage*, and how we work together so that the code in this repo is yours.

@@ -1,0 +1,709 @@
+qid,question,n_relevant,bm25_r@5,dense_r@5,hybrid_r@5,hybrid_mrr@10,dense_top1_score
+4213,Is capmatinib effective for glioblastoma?,1,0.0,0.0,0.0,0.0,0.659
+2835,Describe the mechanism of action of ibalizumab.,16,0.312,0.125,0.312,1.0,0.477
+168,What is the function of Neu5Gc (N-Glycolylneuraminic acid)?,6,0.0,0.333,0.333,0.333,0.696
+3126,What is the mechanism of action of Inclisiran?,11,0.455,0.273,0.455,1.0,0.431
+4456,What is F105-P?,1,1.0,0.0,1.0,0.5,0.315
+767,Is tubulin acetylation involved in cell motility?,7,0.714,0.286,0.571,1.0,0.624
+4216,Which methods infer 3D genome structure without proximity ligation?,9,0.333,0.333,0.444,1.0,0.647
+944,Has protein citrullination been implicated in rheumatoid arthritis?,12,0.167,0.333,0.333,1.0,0.76
+2598,Does MC1R palmitoylation reduce pigmentation?,1,1.0,1.0,1.0,1.0,0.596
+1857,What is the function of transthyretin in cerebrospinal fluid?,19,0.263,0.263,0.263,1.0,0.665
+3867,Which cancers can be treated with Selpercatinib?,12,0.417,0.25,0.417,1.0,0.665
+3671,What is the purpose of the Sunnybrook Facial Grading System?,15,0.333,0.333,0.333,1.0,0.579
+873,What is the function of the AtxA pleiotropic regulator?,16,0.25,0.062,0.188,1.0,0.461
+445,Is there any relationship between histone ubiquitylation and splicing?,4,0.0,0.25,0.25,0.333,0.68
+2791,Is erythropoietin effective for treatment of amyotrophic lateral sclerosis?,2,0.0,0.5,0.0,0.0,0.594
+4628,Is tirabrutinib effective for lymphoma?,6,0.833,0.5,0.667,1.0,0.72
+1241,Is poly (ADP- ribosylation) involved in transcriptional control?,6,0.167,0.0,0.167,0.333,0.661
+4121,Describe a cytokine release syndrome.,10,0.5,0.4,0.5,1.0,0.895
+979,What is oprozomib?,11,0.455,0.091,0.364,0.5,0.453
+1834,Which cells secretes alpha defensin 5?,7,0.143,0.286,0.286,0.25,0.553
+1226,Are there interactomes available for POU5F1 and SOX2?,1,1.0,1.0,1.0,1.0,0.393
+2003,Which library is used for fixed-length approximate string matching?,1,1.0,1.0,1.0,1.0,0.727
+3807,Which main viral protein is targeted by the drug remdesivir?,2,0.5,0.0,0.0,0.143,0.581
+4662,What is IDD in relation to organ transplantation?,3,1.0,1.0,1.0,1.0,0.563
+2522,Does Uc.160 promote cancer?,2,1.0,0.0,0.0,0.143,0.544
+2474,Glecaprevir and Pibrentasvir are used for tratment of which disease?,9,0.556,0.444,0.444,1.0,0.647
+1116,Mutation of which gene and which chromosome cause Neurofibromatosis type I?,24,0.167,0.125,0.167,1.0,0.736
+1156,Is armodafinil used for treatment of insomnia?,13,0.385,0.385,0.385,1.0,0.763
+2176,Is dexamethasone recommended for treatment of intracerebral hemorrhage?,3,0.667,1.0,0.667,1.0,0.654
+337,What is the definition of autophagy?,10,0.5,0.2,0.4,1.0,0.623
+1608,"Elaborate on the potential efficacy of gemcitabine for the treatment of recurrent, platinum-resistant epithelial ovarian cancer.",20,0.25,0.25,0.25,1.0,0.909
+4028,"What does ""28"" stand for in the Disease Activity Score DAS28?",38,0.132,0.132,0.132,1.0,0.623
+1250,Against which organisms has reverse vaccinology been used?,15,0.333,0.267,0.333,1.0,0.581
+375,Is lambrolizumab effective for treatment of patients with melanoma ?,10,0.3,0.3,0.3,1.0,0.719
+2626,Can nanoparticles be used for afterglow imaging?,1,1.0,1.0,1.0,1.0,0.532
+2247,Does TFIIS affect nucleosome positioning?,6,0.167,0.167,0.167,0.5,0.604
+876,Can fetal aneuploidy be detected with non-invasive prenatal testing?,31,0.161,0.129,0.129,1.0,0.77
+3270,Which is the target of belimumab in Systemic Lupus Erythematosus treatment?,7,0.286,0.286,0.429,0.5,0.734
+4212,Describe Full Spectrum of Intolerance to Loss-of-function (FUSIL),1,0.0,0.0,0.0,0.0,0.35
+4692,What disease is also known as Bechterew's Disease?,11,0.455,0.0,0.182,0.5,0.566
+3431,Is ozanezumab effective for amyotrophic lateral sclerosis?,1,1.0,1.0,1.0,1.0,0.726
+1489,Is there any role for long noncoding RNAs in adipogenesis?,1,1.0,1.0,1.0,1.0,0.752
+1896,Has whole exome sequencing been performed in Alzheimer patients?,6,0.167,0.667,0.333,1.0,0.699
+3829,Is there any role of genotoxic pks + E. coli in cancer?,1,0.0,0.0,0.0,0.0,0.539
+2915,"Where, in what US state, was there a measles outbreak in an Amish community",3,1.0,1.0,1.0,1.0,0.791
+641,Which CDK targets control cytokinesis?,1,1.0,1.0,1.0,1.0,0.573
+3121,Mention computational tools that have been developed for alternative polyadenylation (APA) sites analysis,4,1.0,0.75,1.0,1.0,0.538
+3094,Can cardiospheres be produced from skin fibroblasts?,1,1.0,1.0,1.0,1.0,0.55
+2772,What is the mechanism of action of Brigatinib?,18,0.278,0.167,0.222,1.0,0.424
+2565,Does armodafinil improve fatigue of glioma patients?,1,1.0,1.0,1.0,1.0,0.703
+2630,Is there any role of interleukin-11 in cardiovascular fibrosis?,1,0.0,0.0,0.0,0.0,0.564
+642,Are Alu elements transcribed?,14,0.357,0.214,0.286,1.0,0.625
+2468,Describe annotatr,1,1.0,1.0,1.0,1.0,0.451
+911,What are the hallmarks of congestive heart failure?,9,0.556,0.222,0.222,1.0,0.627
+2645,What is the biological role of Neddylation?,13,0.385,0.308,0.385,1.0,0.517
+2786,Do yeast LTR give rise to circular DNA?,4,0.5,0.75,0.75,1.0,0.718
+2907,What is the mechanism of action of durvalumab?,23,0.217,0.043,0.174,1.0,0.455
+664,Which is the phosphorylated residue in the promoter paused form of RNA polymerase II?,8,0.375,0.25,0.375,1.0,0.669
+4424,Describe applications of the CHALICE rule?,11,0.455,0.0,0.182,0.5,0.317
+3970,Does erenumab target the calcitonin gene-related peptide?,1,1.0,0.0,1.0,0.2,0.67
+1901,Is there any role for Pds5b in cohesion establishment?,1,1.0,1.0,1.0,0.5,0.476
+2300,Which test is used to diagnose colour synesthesia?,4,1.0,1.0,1.0,1.0,0.684
+825,"Could Catecholaminergic Polymorphic Ventricular Tachycardia (CPVT)
+cause sudden cardiac death?",38,0.079,0.079,0.079,1.0,0.845
+3609,Which disease is Dasatinib used to treat?,9,0.333,0.111,0.111,0.5,0.6
+3886,What is the mode of administration of AZD8601?,1,0.0,0.0,0.0,0.0,0.25
+2240,What is the role of TAD protein domain?,33,0.152,0.0,0.091,1.0,0.561
+4179,"What is the effect of the venom of the cone snail, Conus tulipa?",8,0.5,0.375,0.5,1.0,0.625
+4266,Is cytokeratin a tumor marker?,4,0.75,0.5,0.75,1.0,0.541
+850,What is the sedimentation coefficient of the mammalian mitoribosome?,6,0.5,0.5,0.667,1.0,0.546
+1492,Describe the known functions for the prothymosin alpha c-terminal peptide?,9,0.556,0.222,0.556,1.0,0.582
+4184,Are interferons defensive proteins?,4,0.0,0.25,0.0,0.0,0.566
+449,What is situs inversus?,8,0.375,0.375,0.25,1.0,0.458
+3832,"Is the Paramyxovirus geneome segmented, negative-sense RNA?",15,0.333,0.267,0.333,1.0,0.711
+2449,Is cilengitide effective for treatment of glioblastoma?,10,0.3,0.3,0.3,0.5,0.844
+181,Is the abnormal dosage of ultraconserved elements disfavored in cancer cells?,1,0.0,0.0,0.0,0.0,0.532
+2347,Do bacteria from the genus Morexella cause respiratory infections?,2,1.0,0.5,1.0,1.0,0.553
+506,Are there conserved noncoding elements identified between genomes of human and teleosts?,8,0.25,0.375,0.5,1.0,0.717
+4283,Is AZD9668 a VEGF mRNA drug?,1,1.0,0.0,0.0,0.143,0.609
+4701,Is ASF1 phopshorylated by  the Tousled-like kinases?,5,1.0,0.4,0.4,1.0,0.548
+4009,Why are male calico cats rare?,3,1.0,1.0,1.0,1.0,0.587
+0,Is Hirschsprung disease a mendelian or a multifactorial disorder?,9,0.444,0.111,0.333,1.0,0.693
+2163,"Which mushroom is poisonous, Amanita phalloides or Agaricus Bisporus",3,0.667,0.333,0.667,1.0,0.487
+1630,Which extra thyroid tissues have thyrotropin (TSH) receptors?,5,0.0,0.0,0.0,0.0,0.64
+3417,Which disease is ZP-PTH used for?,1,1.0,1.0,1.0,1.0,0.514
+2417,Which siRNA based drug is in clinical trials for the treatment of pancreatic cancer?,2,0.5,0.5,1.0,1.0,0.711
+1872,What is adhesive capsulitis,14,0.357,0.357,0.357,1.0,0.709
+714,Which proteins are involved in actin bundling and filopodia formation and function?,11,0.455,0.273,0.364,1.0,0.727
+4115,"On what chromosome is the gene for ""SILVER"" coat color found for the domestic cat?",1,1.0,1.0,1.0,1.0,0.772
+3364,Is PRDM9 essential for meiosis?,6,0.667,0.333,0.333,1.0,0.727
+2147,What is MPE-seq?,1,1.0,0.0,1.0,0.5,0.323
+2853,What is the function of the Nup153 protein?,8,0.5,0.25,0.25,1.0,0.667
+3479,Is modified vaccinia Ankara effective for smallpox?,17,0.294,0.294,0.294,1.0,0.803
+859,Which trinucleotide repeat disorders are affecting the nervous system?,2,0.5,1.0,0.5,1.0,0.637
+113,Which are the genes thought to be regulated by EWS/FLI?,7,0.714,0.0,0.429,1.0,0.515
+3825,List types of mutations.,3,0.0,0.0,0.0,0.0,0.569
+505,Which are the main methods for pharmacophore modelling?,20,0.25,0.2,0.2,1.0,0.688
+2930,Do raspberries improve postprandial glucose and acute and chronic inflammation in adults with type 2 Diabetes?,1,0.0,1.0,1.0,0.2,0.584
+2948,Name one CCR4 targeted drug.,1,0.0,0.0,0.0,0.0,0.509
+3011,Fecal transplantation is used to treat infection with what bacteria?,19,0.263,0.263,0.263,1.0,0.657
+4282,What is Etizolam?,13,0.385,0.385,0.385,1.0,0.632
+3432,Is Dexmecamylamine effective for depression?,3,1.0,0.667,0.667,1.0,0.632
+855,Do carmustine wafers improve survival of glioblastoma patients?,37,0.135,0.108,0.108,1.0,0.818
+3878,Which drugs are included in the VIFUP regimen for breast cancer?,5,0.8,0.4,0.8,1.0,0.571
+393,Is there an association between bruxism and reflux?,10,0.4,0.3,0.5,1.0,0.624
+542,What was the purpose of the FANTOM5 project?,3,0.0,0.333,0.333,0.333,0.357
+3481,What is the LINCS Program?,7,0.714,0.143,0.429,1.0,0.328
+1007,What is the mechanism of action of APOBEC3G cytidine deaminase to inhibit HIV-1 replication?,7,0.429,0.286,0.429,1.0,0.824
+33,"What is the meaning of the acronym ""TAILS"" used in protein N-terminomics?",6,0.5,0.667,0.667,1.0,0.473
+3267,How many proteins have been queried for protein partners by the Drosophila protein interaction map (DPiM)?,1,1.0,1.0,1.0,1.0,0.563
+845,How is CBX1/M31 related to position-effect variegation?,6,0.667,0.5,0.5,1.0,0.361
+186,Which syndrome is associated with mutant DVL1?,2,0.5,0.0,0.5,0.25,0.585
+2358,"What causes ""Puffy hand syndrome""?",9,0.556,0.444,0.556,1.0,0.763
+3507,Which diagnostic test is approved for coronavirus infection screening?,4,0.0,0.75,0.75,1.0,0.617
+4271,List known pseudokinases.,8,0.0,0.0,0.0,0.0,0.493
+247,What is the effect of ivabradine in heart failure with preserved ejection fraction?,5,0.4,0.0,0.2,0.2,0.718
+527,Which is the defective protein causing the lysosomal storage disease Fabry?,6,0.333,0.0,0.167,0.333,0.681
+1470,List available tools for genomic visualisation in comparative genomics,3,0.333,0.667,0.667,1.0,0.713
+1391,Can RNASeq be used for the analysis of nascent transcripts?,11,0.0,0.0,0.091,0.25,0.607
+3406,Does xaliproden improve prognosis of amyotrophic lateral sclerosis?,4,0.5,0.5,0.5,1.0,0.706
+4706,"LINC00339 is a diagnostic, prognostic and treatment efficacy biomarker for what disease?",16,0.125,0.188,0.312,1.0,0.509
+1888,What gene is mutated in Sickle Cell Anemia?,9,0.444,0.444,0.444,1.0,0.742
+2972,When is serum AFP used as marker?,5,0.6,0.0,0.4,0.5,0.479
+2445,Which algorithm has been developed in order to improve multiple circular sequence alignment using refined sequences?,1,1.0,1.0,1.0,1.0,0.804
+468,What are the major clinical Villefranche criteria for classic Ehlers-Danlos syndrome?,1,1.0,0.0,1.0,0.25,0.689
+2684,What is the dardarin protein?,6,0.833,0.0,0.333,0.333,0.492
+741,Is the circadian clock involved in ribosome biogenesis?,1,1.0,1.0,1.0,1.0,0.813
+1080,How is bladder wall thickness measured?,14,0.357,0.357,0.357,1.0,0.728
+1372,Does nimotuzumab improve survival of glioblastoma patients?,11,0.364,0.364,0.364,1.0,0.788
+4024,Is the apilimod inhibitor effective against SARS-CoV-2?,1,1.0,1.0,1.0,1.0,0.574
+43,What is evaluated using the EORTC QLQ – INFO25 questionnaire?,7,0.571,0.429,0.571,1.0,0.633
+1914,"What is ""Epitranscriptome analysis""?",7,0.714,0.286,0.429,1.0,0.408
+278,Is the tricarboxylic acid (TCA) cycle affected in inflammation?,10,0.2,0.1,0.3,1.0,0.473
+2747,Which Lisp framework has been developed for image processing?,1,1.0,1.0,1.0,1.0,0.565
+2432,Centor criteria are used for which disease?,16,0.312,0.125,0.188,1.0,0.481
+4516,Which models are used for predicting disease progression in Duchenne Muscular Dystrophy?,7,0.143,0.143,0.143,0.25,0.678
+1223,Is there any association of the chromosomal region harboring the gene ITIH3 with schizophrenia?,8,0.375,0.25,0.25,1.0,0.665
+3414,Is the protein MCL-1 anti-apoptotic?,3,0.333,0.0,0.0,0.0,0.569
+3541,"How does LB-100 affect the DDR proteins (BRCA1, Chk2, and γH2AX)?",1,1.0,0.0,0.0,0.143,0.535
+1770,What is the mechanism of action of peginesatide?,37,0.135,0.135,0.135,1.0,0.534
+1605,What is the mechanism of cementogenesis in pulp regeneration?,4,0.75,0.75,0.75,1.0,0.528
+1483,List the diseases that can be treated using Vedolizumab.,36,0.139,0.139,0.139,1.0,0.649
+3515,Can brain derived exosomes carry APP molecules?,4,0.75,0.5,1.0,1.0,0.721
+1426,Which is the mechanism used by bacteria to induce tumors in Arabidopsis?,11,0.091,0.455,0.273,1.0,0.607
+3141,Which enhancers are characterized as latent?,1,1.0,1.0,1.0,1.0,0.513
+563,Which bacteria caused plague?,2,0.5,0.0,0.0,0.1,0.604
+1035,Which gene is responsible for the development of Sotos syndrome?,12,0.417,0.417,0.417,1.0,0.724
+1319,Which species of bacteria did the mitochondria originate from?,11,0.182,0.455,0.455,1.0,0.68
+1813,What are the SINEUPs?,6,0.833,0.167,0.5,1.0,0.277
+3989,List features of the Thrombotic Thrombocytopenic Purpura pentad.,38,0.132,0.132,0.132,1.0,0.73
+3698,For how long do Drosophila embryos use maternal genome mRNA?,3,0.0,0.667,0.333,0.25,0.592
+487,What is considered a reliable technique for the definitive cytogenetic diagnosis of Fanconi anemia homozygosity?,4,0.75,0.25,0.5,1.0,0.76
+561,What is the target protein of the drug Idelalisib?,9,0.111,0.0,0.0,0.0,0.553
+3122,What is patisiran?,1,1.0,1.0,1.0,1.0,0.479
+946,Which is the mass-tag that reveal the ubiquitination of a lysine residue?,7,0.286,0.286,0.429,1.0,0.615
+3992,What is the role of Tcf3 in the maintenance of pluripotency?,8,0.375,0.25,0.375,1.0,0.456
+2454,Does the human lncRNA LINC-PINT promote tumorigenesis?,2,1.0,0.5,1.0,1.0,0.746
+2656,Is Enlimomab effective for stroke treatment?,5,1.0,0.4,0.4,1.0,0.731
+2542,Is polyadenylation a process that stabilizes a protein by adding a string of Adenosine residues to the end of the molecule?,25,0.2,0.16,0.2,1.0,0.614
+2407,Has the proteome of mice hippocampus been analysed?,5,0.0,0.4,0.4,0.333,0.562
+3033,Is there a link between BCL11B haploinsufficiency and syndromic neurodevelopmental delay?,1,0.0,0.0,0.0,0.0,0.53
+964,RTS S AS01 vaccine was developed to prevent which disease?,19,0.263,0.211,0.263,1.0,0.618
+4210,Is the zelda transcription factor a chromatin remodeller?,13,0.308,0.308,0.385,1.0,0.604
+2949,What is the mechanism of action of cemiplimab?,5,0.4,0.4,0.4,1.0,0.421
+3462,What is the mechanism of action of Erdafitinib?,13,0.385,0.077,0.385,1.0,0.509
+3271,Salzburg EEG criteria are used to diagnose which disorder?,9,0.556,0.444,0.556,1.0,0.672
+3972,Brensocatib was tested for treatment of which disease?,1,1.0,1.0,1.0,1.0,0.559
+3510,Are there interactions between short and long noncoding RNAs?,1,1.0,1.0,1.0,1.0,0.751
+2198,What is the function of mTOR?,6,0.333,0.5,0.667,1.0,0.522
+889,Which metazaon species or taxa are known to lack selenoproteins,6,0.333,0.667,0.667,1.0,0.687
+3844,What is marked by DNaseI hypersensitive sites?,16,0.312,0.25,0.25,1.0,0.616
+4246,What is the role of cytidine deaminase in healthy cells?,5,0.2,0.0,0.2,0.2,0.494
+3909,What does fingolimod do to the grey matter of the brain?,1,1.0,1.0,1.0,1.0,0.542
+3226,Is myc a tumour suppressor gene?,4,0.0,0.0,0.0,0.0,0.7
+1220,Which disease is treated with Eliglustat?,9,0.556,0.333,0.556,1.0,0.572
+2803,What is the 3D genome browser?,2,0.5,0.5,0.5,1.0,0.747
+4090,What is the function of the HSJ1 proteins?,4,1.0,0.5,0.75,1.0,0.65
+4425,What is the KDEL retention signal?,5,0.4,0.0,0.2,0.25,0.406
+456,What is the association between Generalized anxiety disorder and mortality risk?,11,0.455,0.455,0.455,1.0,0.76
+1656,Is the microRNA 132 (miR-132) involved in brain pathologies?,12,0.417,0.333,0.333,1.0,0.612
+1500,To what extent does HPV vaccination reduce the risk for cervical cancer?,11,0.455,0.455,0.455,1.0,0.832
+4261,Is Lysozyme abundant in human tears?,6,0.667,0.333,0.5,1.0,0.571
+3540,Is TIM-3 a target for cancer immunotherapy in NSCLC?,6,0.667,0.5,0.5,1.0,0.595
+748,Which are the most common methods for gene prioritization analysis?,35,0.143,0.143,0.143,1.0,0.714
+4402,Which protein does capmatinib bind?,1,1.0,1.0,1.0,1.0,0.504
+675,Which multiple kinase inhibitors are used in cancer therapy?,1,1.0,0.0,1.0,1.0,0.688
+1039,List scaffold proteins of the ERK signaling pathway.,31,0.161,0.129,0.161,1.0,0.732
+2790,Is the PINES framework being used for the prediction of coding variants?,1,1.0,1.0,1.0,1.0,0.438
+1613,Do plant genomes contain CpG islands?,7,0.571,0.429,0.429,1.0,0.726
+1607,What is the effect of ranolazine in diastolic heart failure?,13,0.308,0.385,0.308,1.0,0.749
+2448,Fusarium oxysporum f. sp lycopersici. is a plant pathogen in plants producing what common food?,17,0.294,0.294,0.294,1.0,0.73
+2489,What is SMiLE-seq?,1,1.0,0.0,1.0,0.5,0.343
+3204,What is the function of the cGAS pathway?,9,0.444,0.111,0.222,1.0,0.468
+1322,What is the inheritance pattern of Hunter disease or mucopolysaccharidosis II?,7,0.286,0.143,0.143,1.0,0.731
+3251,List features of the Currarino triad.,16,0.312,0.312,0.312,1.0,0.574
+2661,Has rituximab been considered as a treatment for chronic fatigues syndrome? (November 2017),1,0.0,1.0,1.0,0.2,0.711
+3774,What does CMB305 contain?,1,1.0,0.0,1.0,0.333,0.393
+805,Which intermediate filament (IF) protein can be used as a non-specific marker of the neuronal precursor cells of the subventricular zone?,15,0.333,0.133,0.267,1.0,0.625
+974,How are CRM (cis-regulatory modules) defined?,15,0.2,0.133,0.2,1.0,0.548
+799,What is the average diameter of intermediate filaments?,11,0.455,0.455,0.455,1.0,0.534
+3853,Which is the main difference in the roles of Otx2 and Nanog during development?,4,1.0,0.75,0.75,1.0,0.435
+3144,Is the protein Asporin related to disease?,4,0.75,0.25,0.5,1.0,0.514
+3311,Which was the first genetically modified organism (GMO) to be used as vaccine?,1,1.0,1.0,1.0,1.0,0.574
+2687,What nerve is involved in carpal tunnel syndrome?,11,0.364,0.182,0.273,1.0,0.735
+2874,Are phagosomal proteins ubiquitinated?,2,0.5,0.5,0.5,1.0,0.566
+1338,What is the usual HER-2 status in breast cancer associated with Li-Fraumeni syndrome?,4,0.75,0.75,0.75,1.0,0.697
+1353,Which syndrome is associated with mutations in the LYST gene?,25,0.2,0.16,0.2,1.0,0.638
+176,Which disease is characterized by congenital absence of intrinsic ganglion cells of the gastrointestinal tract?,15,0.333,0.267,0.267,1.0,0.609
+2526,"Which disease can be diagnosed with the ""probe to bone"" test?",10,0.3,0.4,0.5,1.0,0.639
+189,What is the Genomic Regions Enrichment of Annotations Tool (GREAT)?,1,1.0,0.0,1.0,0.2,0.722
+4399,Is gabapentin effective for chronic pelvic pain?,2,1.0,1.0,1.0,1.0,0.865
+3487,Can the radiation of cellphones be dangerous?,2,1.0,0.5,1.0,1.0,0.625
+2959,Is Adar3 involved in learning and memory?,1,1.0,1.0,1.0,1.0,0.524
+3499,List approved radioprotective compounds,1,1.0,1.0,1.0,1.0,0.587
+1763,Data from which major epigenome projects are contained in the DeepBlue epigenomic data server?,1,1.0,1.0,1.0,0.5,0.756
+589,Which phenotypes are associated with heterozygous mutations of the BSCL2 gene?,7,0.714,0.429,0.571,1.0,0.579
+3134,Which was the first approved tumor treatment using a common biomarker rather than specified tumor locations in the body?,1,1.0,1.0,1.0,1.0,0.513
+3071,How can super-enhancers be used in disease diagnosis?,1,1.0,1.0,1.0,1.0,0.591
+126,"What are 'vildagliptin', 'sitagliptin', 'saxagliptin', 'alogliptin', 'linagliptin', and 'dutogliptin'?",27,0.185,0.185,0.185,1.0,0.491
+3181,Name the uses of Sideritis scardica in traditional medicine.,1,1.0,1.0,1.0,1.0,0.661
+4175,Which recombinant antibody therapeutics were granted marketing approval in 2014?,1,1.0,1.0,1.0,1.0,0.777
+3422,In which cells does TLR7 escape X-chromosome inactivation?,3,1.0,0.667,0.667,1.0,0.681
+1746,What is known about the Kub5-Hera/RPRD1B interactome?,1,1.0,0.0,1.0,1.0,0.475
+4625,What class of drugs is commonly associated with Drug-induced interstitial lung disease (DIILD)?,18,0.278,0.278,0.278,1.0,0.768
+3253,What are invasomes,4,1.0,0.25,0.75,1.0,0.535
+3717,List 3 PD-L1 inhibitors on the market as of 2018.,1,0.0,0.0,0.0,0.0,0.614
+3633,Which method has been developed for mapping of Transcription Start Sites (TSS) starting from nanograms of RNA?,1,0.0,0.0,1.0,0.2,0.597
+1188,Which protein is affected by dusp8 activation?,7,0.429,0.0,0.429,1.0,0.614
+685,Which is the target of the drug Denosumab?,4,0.25,0.0,0.25,0.5,0.587
+3316,What is the mechanism of action of ozanimod?,14,0.214,0.214,0.286,0.5,0.481
+2193,"What type of genome, (RNA or DNA, double stranded single stranded) is found in the the virus that causes blue tongue disease?",1,0.0,1.0,1.0,0.5,0.708
+1267,Does HER2 under-expression lead to favorable response to trastuzumab?,13,0.077,0.0,0.0,0.143,0.688
+4568,What induces downstream of gene (DoG) readthrough transcription?,7,0.714,0.714,0.714,1.0,0.662
+2973,Have yeast prions become important models for the study of the basic mechanisms underlying human amyloid diseases?,11,0.455,0.364,0.364,1.0,0.856
+4056,What is the target of adalimumab?,16,0.312,0.125,0.25,1.0,0.691
+2008,Is Meis1 implicated in microphthalmia?,1,1.0,1.0,1.0,1.0,0.551
+3915,List the main proteins found in human saliva.,4,0.5,0.25,0.75,0.5,0.659
+2465,What is the mechanism of action of Fremanezumab?,6,0.5,0.333,0.5,0.5,0.535
+4641,What is Cereblon?,4,0.75,0.0,0.75,0.5,0.466
+3920,What promotes amyloid-peptide beta 42 (Aβ42) accumulation in neuroblastoma cells?,1,1.0,0.0,1.0,0.333,0.664
+1269,Which is the molecular function of the protein CCDC40?,9,0.556,0.0,0.222,0.333,0.565
+431,Is invasion and metastasis one of the hallmarks of cancer?,1,0.0,0.0,0.0,0.0,0.561
+1978,Do histone variant mH2A (macro-H2A) levels decrease upon differentiation?,6,0.167,0.333,0.5,1.0,0.621
+688,Is Ctf4 involved in sister chromatid cohesion establishment?,13,0.308,0.231,0.385,1.0,0.681
+549,What are the effects of ILK ablation?,9,0.556,0.0,0.333,1.0,0.462
+1946,Which is the relation between coffee consumption and stroke risk?,1,1.0,1.0,1.0,1.0,0.684
+4040,Is there an upper limit on the functional fraction of the human genome?,1,1.0,1.0,1.0,1.0,0.587
+3601,List types of DNA lesions caused by UV light.,3,0.0,0.333,0.0,0.111,0.59
+2076,What is MIRA-seq?,4,1.0,0.0,0.5,1.0,0.342
+4421,Is the 22-item sino-nasal outcome test (SNOT-22) a widely used measure for Health-Related Quality-of-Life (HRQOL) associated with chronic rhinosinusitis (CRS)?,16,0.312,0.312,0.312,1.0,0.798
+3307,Which drugs are included in the drug LONSURF?,12,0.167,0.0,0.0,0.0,0.519
+1595,Does TRIM37 gene mutation causes Mulibrey nanism?,11,0.455,0.455,0.455,1.0,0.813
+2363,What is the asosciation between the eustachian tube and the palatine muscle of the uvula?,1,1.0,1.0,1.0,1.0,0.419
+22,Are transcription and splicing connected?,16,0.125,0.125,0.125,1.0,0.718
+2860,Can CPX-351 be used for the treatment of tuberculosis?,1,1.0,0.0,0.0,0.0,0.606
+1926,Define lncRNA.,6,0.0,0.0,0.0,0.0,0.669
+2155,What is a miR?,4,0.0,0.0,0.0,0.0,0.534
+1228,Is Rheumatoid Arthritis related to myopathy?,7,0.429,0.286,0.286,1.0,0.643
+4513,Which are the components that evaluate druglikeness?,8,0.375,0.25,0.625,1.0,0.573
+2719,What is the clathrin triskelia structure?,3,1.0,1.0,1.0,1.0,0.501
+4397,Which VKORC1 genotypes are associated with a need for lower warfarin maintenance dose?,1,0.0,0.0,0.0,0.0,0.739
+3513,What is the role of Scc2/Nipbl?,1,1.0,0.0,1.0,0.333,0.406
+199,Which is the branch site consensus sequence in U12-dependent introns?,1,1.0,1.0,1.0,0.5,0.615
+261,Which enzyme deficiency can cause GM1 gangliosidoses?,16,0.312,0.312,0.312,1.0,0.784
+1243,what is the role of prostaglandins in cardiac regenaration after myocardial infarction?,3,0.0,0.667,0.0,0.143,0.568
+3411,What is a J pouch?,4,0.5,0.75,0.75,1.0,0.473
+1148,How histone deacetylation causes transcriptional gene silencing?,77,0.065,0.013,0.065,1.0,0.655
+3912,What is blepharospasm?,20,0.25,0.25,0.25,1.0,0.645
+2780,Is cariprazine effective for treatment of bipolar disorder?,21,0.238,0.19,0.238,1.0,0.765
+491,Which are the characteristics of  Andersen syndrome?,29,0.172,0.138,0.172,1.0,0.67
+823,Magnetic beads has been used in numerous applications. List some coatings used.,26,0.192,0.154,0.192,1.0,0.394
+3038,What organism causes hepatic capillariasis?,3,1.0,1.0,1.0,1.0,0.703
+2950,Which algorithm has been developed for finding conserved non-coding elements (CNEs) in genomes?,1,1.0,1.0,1.0,1.0,0.757
+2467,What is the role of nimotuzumab in treatment of pontine glioma?,9,0.333,0.222,0.333,1.0,0.782
+222,Is there any association between Jarid2 and miR-155 in Th17 cells?,2,1.0,1.0,1.0,1.0,0.727
+374,Is desmin an intermediate filament protein involved in Dilated Cardiomyopathy (DCM)?,14,0.286,0.286,0.357,1.0,0.696
+2327,Is ACI-35 a passive vaccine?,1,0.0,0.0,0.0,0.0,0.485
+2296,Which algorithm is used by the UCSC Genome Browser?,10,0.5,0.5,0.5,1.0,0.753
+2291,How many Groucho-related genes (GRG) are contained in the mouse genome?,7,0.714,0.571,0.714,1.0,0.608
+4536,What is the incubation period for COVID-19?,26,0.192,0.192,0.192,1.0,0.776
+1463,Is there any evidence of dysregulated long non coding RNAs and Alzheimer's disease?,7,0.429,0.286,0.429,1.0,0.644
+3830,Should tirilazad be used for treatment of ischemic stroke?,3,1.0,0.667,1.0,1.0,0.78
+3117,Are there tools for visualizing and processing long-read sequencing data?,1,1.0,1.0,1.0,1.0,0.729
+1731,Which is the most widely used anti-TNF drug?,5,0.2,0.0,0.0,0.0,0.583
+1582,Which drug is considered as the first line treatment of fibromyalgia?,4,0.75,0.75,0.75,1.0,0.762
+2356,Describe the Manta algorithm for detection of structural variants,1,1.0,1.0,1.0,0.5,0.554
+1893,What is formin associated with in the snail?,1,1.0,1.0,1.0,1.0,0.6
+3118,Name siRNA drugs that have entered phase 2-3 clinical trials (by 2019).,1,1.0,1.0,1.0,1.0,0.656
+3258,When was Fluzone Intradermal replaced with Fluzone Intradermal Quadrivalent?,1,1.0,1.0,1.0,0.5,0.673
+2947,Are there tools for reviewing variant calls?,2,1.0,1.0,1.0,1.0,0.544
+94,Which technique is used for detection of EWS/FLI1 fusion transcripts?,10,0.3,0.2,0.3,1.0,0.543
+4602,What is the effect of grapefruit juice on CYP3A4?,1,1.0,1.0,1.0,1.0,0.665
+1052,Is Propofol used for short-term sedation?,22,0.227,0.227,0.227,1.0,0.722
+3746,Describe the mechanism of action of Omecamtiv Mecarbil.,24,0.208,0.208,0.208,1.0,0.542
+2206,What organism causes tularemia?,13,0.385,0.385,0.385,1.0,0.609
+3453,What is characteristic to Fitz-Hugh–Curtis syndrome?,13,0.154,0.385,0.308,1.0,0.676
+2194,"What is a ""chemobrain""?",5,1.0,0.4,0.8,1.0,0.516
+502,Is Mycobacterium avium less susceptible to antibiotics than Mycobacterium tuberculosis?,12,0.333,0.25,0.417,1.0,0.637
+1217,Which syndrome is associated with OATP1B1 and OATP1B3 deficiency?,2,1.0,0.0,0.5,0.5,0.567
+1249,Which protein interacts with the Ragulator-RAG GTPases to control mTOR activity?,3,0.333,0.333,0.667,0.333,0.695
+2754,List the main PPI databases.,8,0.0,0.0,0.0,0.0,0.383
+4509,Which disease phenotype has the worst prognosis in Duchenne Muscular Dystrophy?,6,0.333,0.167,0.333,1.0,0.688
+2208,List 3 features of IRVAN syndrome.,14,0.357,0.357,0.357,1.0,0.604
+2799,Can simvastatin alleviate depressive symptoms?,1,1.0,1.0,1.0,1.0,0.728
+2203,List cardinal features of the Triple A syndrome.,16,0.188,0.062,0.062,0.333,0.686
+2532,"In quadruped mammals, what bones make up the stifle?",1,1.0,0.0,1.0,0.5,0.457
+667,Describe a diet that reduces the chance of kidney stones.,19,0.263,0.263,0.211,1.0,0.68
+1550,Is macitentan an ET agonist?,29,0.172,0.103,0.172,1.0,0.676
+1559,Are the proteins Erbin (LAP2) and Merlin cooperating?,2,1.0,0.5,1.0,1.0,0.536
+2410,Is overproduction of transthyretin is associated with amyloidosis associated neuropathy?,7,0.429,0.286,0.286,1.0,0.684
+1989,Does CRISPR inversion of CTCF sites alter genome topology?,1,0.0,0.0,0.0,0.0,0.657
+62,Is pregnancy an additional risk during during H1N1 infection?,23,0.217,0.217,0.217,1.0,0.701
+2442,Which genes belong to the AUX/IAA family of transcription repressors in plants?,16,0.312,0.312,0.312,1.0,0.801
+3737,Which is the most common monogenic cause of common variable immunodeficiency (CVID) in Europeans?,2,0.0,0.0,0.0,0.0,0.474
+3167,Can miR-122 target RUNX2?,1,1.0,1.0,1.0,1.0,0.416
+4563,What are the currently FDA approved monoclonal antibodies for myeloma?,1,0.0,1.0,0.0,0.143,0.706
+4576,Which type of cancer has been suggested as a strategy for potential small-molecule inhibition of METTL3?,1,0.0,0.0,0.0,0.0,0.623
+3332,What is OAC CHV?,2,1.0,0.0,1.0,0.5,0.423
+1865,Is adalimumab effective for hidradenitis suppurativa?,28,0.179,0.179,0.179,1.0,0.851
+4534,Should acetaminophen or nonsteroidal anti-inflammatory drugs (NSAIDs) be used when providing supportive care for COVID-19?,12,0.417,0.417,0.417,1.0,0.742
+3623,Who should wear dosimeters?,3,0.333,1.0,0.667,0.5,0.462
+2620,Is DNA polymerase θ involved in DNA repair?,4,0.0,0.5,0.0,0.125,0.684
+2129,Is diphosphatidylglycerol (cardiolipin) a phospholipid of the mitochondrial membranes?,35,0.143,0.114,0.143,1.0,0.741
+3276,Which is the most mutated gene in dilated cardiomyopathy (DCM)?,8,0.0,0.125,0.125,0.333,0.712
+3855,Does IL18 signaling have a role in thymus?,1,1.0,1.0,1.0,1.0,0.681
+3218,"Where in the body, is ghrelin secreted?",18,0.278,0.278,0.278,1.0,0.695
+2652,Name 4 circular RNA molecules associated with carcinogenesis.,4,0.25,0.25,0.25,0.5,0.721
+391,Does the majority of the mitochondrial genomes abide to the second parity rule (PR2)?,3,0.667,1.0,1.0,1.0,0.73
+4408,Does UBE4B promote renal cancer?,1,1.0,1.0,1.0,1.0,0.735
+3340,Is MLL3 part of the ASCOM complex?,1,1.0,0.0,1.0,0.2,0.469
+765,List available methods for transmembrane protein topology prediction.,10,0.4,0.4,0.4,1.0,0.815
+267,Where is the protein CLIC1 localized?,3,1.0,0.333,1.0,1.0,0.561
+2162,What is the inheritance of hypophosphatemic rickets?,15,0.333,0.333,0.333,1.0,0.718
+4501,What is the correlation of Cathepsin L and COVID-19?,3,0.333,0.0,0.0,0.0,0.542
+1740,What is the frequency of mutations induced spontaneously through Ethylnitrosourea (ENU) mutagenesis?,7,0.571,0.714,0.714,1.0,0.622
+4010,Which master regulator drives liver development?,9,0.444,0.222,0.333,1.0,0.53
+517,Which JAK (Janus kinase) inhibitor is approved for treatment of rheumatoid arthritis?,31,0.097,0.065,0.097,1.0,0.844
+3707,Has MLE4901 been tested in phase III clinical trials?,1,1.0,0.0,0.0,0.111,0.471
+3241,Can Enlimomab improve stroke outcomes?,7,0.571,0.286,0.286,1.0,0.696
+3495,What is the function of the Spt6 gene in yeast?,9,0.556,0.444,0.556,1.0,0.682
+2460,Describe the Match BAM to VCF (MBV) method.,1,1.0,1.0,1.0,1.0,0.402
+3929,What genes is implicated in myotonic goats and other  nondystrophic myotonias?,15,0.333,0.267,0.333,1.0,0.615
+694,Is there a phylogenetic analysis for HIV?,17,0.294,0.294,0.294,1.0,0.642
+2096,Is Cryptococcus neoformans a frequent cause of isolated skin infections in immunocompromised individuals,4,1.0,1.0,1.0,1.0,0.798
+4123,What are the EMA and FDA recommendations regarding pharmacogenetic testing for abacavir?,1,1.0,1.0,1.0,1.0,0.725
+2617,Is there a link between nuclear position and DNA repair pathway choice?,1,1.0,1.0,1.0,1.0,0.637
+2058,List genes associated with hypolipidemia.,4,0.5,0.5,1.0,1.0,0.575
+806,Which enzyme is involved in the maintenance of DNA (cytosine-5-)-methylation?,68,0.0,0.015,0.015,0.25,0.661
+3555,Is AZD5153 active in prostate cancer?,1,1.0,1.0,1.0,1.0,0.665
+2577,Is Citrobacter rodentium pathogenic?,4,1.0,0.5,0.75,1.0,0.516
+3257,List symptoms of the One-and-a-half syndrome.,14,0.357,0.286,0.357,1.0,0.669
+4008,Which are the parts of a flaggelum?,3,0.0,1.0,1.0,1.0,0.436
+2205,Does the Abelson-related gene (ARG) gene encode for a serine kinase?,13,0.385,0.385,0.385,1.0,0.53
+1933,What is Dravet syndrome?,22,0.227,0.227,0.227,1.0,0.744
+1761,Which enzyme is inhibited by niraparib?,20,0.15,0.1,0.1,0.25,0.58
+3852,What is FeatureCounts used for?,4,0.75,0.25,0.5,1.0,0.311
+1902,Which factors are considered in the FUNC score for intracerebral hemorrhage?,1,1.0,1.0,1.0,1.0,0.627
+444,What is the percentage of responders to tetrabenazine treatment for dystonia in children?,11,0.455,0.455,0.455,1.0,0.77
+3904,Is Ixodes a species of tick?,39,0.128,0.128,0.128,1.0,0.743
+3293,List targeted genome editing methodologies,2,0.5,0.5,0.5,1.0,0.671
+1864,What is the role of the constitutive photomorphogenesis 9 signalosome (CSN)?,27,0.185,0.185,0.185,1.0,0.663
+3560,What is the cyberknife used for?,3,1.0,0.667,1.0,1.0,0.48
+3143,"Velocardial facial syndrome, otherwise known as Di George syndrome  is caused by a deletion in chromosome 21, yes or no?",7,0.571,0.714,0.714,1.0,0.778
+3061,What is the role of CD28 with respect to bacterial superantigen toxins?,3,1.0,1.0,1.0,1.0,0.72
+1069,Which are the most frequent syndromes associated with inherited bone marrow failure?,2,1.0,1.0,1.0,1.0,0.607
+2762,Which type of sarcoma has been associated with members of the oral microbiome?,1,1.0,1.0,1.0,1.0,0.594
+3449,Can Flotillin be used as exosomal marker?,2,1.0,0.5,1.0,1.0,0.501
+4280,Tofersen has been developed for treatment of which disease?,2,1.0,0.5,1.0,1.0,0.596
+386,Is pesticide exposure associated with polyneuropathy?,41,0.122,0.122,0.122,1.0,0.746
+287,What is the biological role of expansins in fungi?,6,0.167,0.333,0.333,1.0,0.575
+1046,What are the generic versions of Viagra,3,0.333,0.667,0.667,0.5,0.572
+1810,Which software package is available for the analysis of conserved genomic loci?,1,1.0,1.0,1.0,1.0,0.663
+4026,How is the STING protein activated?,5,0.4,0.2,0.6,1.0,0.494
+3489,Can radiation induced meningiomas be treated with radiosurgery?,8,0.5,0.625,0.625,1.0,0.803
+2271,Is davunetide being considered for the treatment of progressive supranuclear palsy?,1,1.0,1.0,1.0,1.0,0.617
+2897,Is lucatumumab a polyclonal antibody?,1,1.0,1.0,1.0,1.0,0.61
+3216,Is collagen matrix of human articular cartilage changing with disease?,3,0.667,0.667,0.667,1.0,0.691
+3078,Describe the bartender algorithm,1,1.0,0.0,1.0,0.333,0.334
+2053,Where are the unipolar brush cells localized?,25,0.2,0.2,0.2,1.0,0.594
+1621,What is the association between GERD and gluten ?,5,0.0,0.6,0.2,0.333,0.674
+3509,Can nrf2 activation lead to resistance to radiotherapy?,4,0.75,0.5,0.75,1.0,0.633
+4335,Which glands in the bee secretes royal jelly?,4,0.75,0.25,0.5,1.0,0.689
+2875,A herd immunity of what percentage of the population is required to prevent sporadic outbreaks?,1,1.0,0.0,0.0,0.111,0.569
+1163,What is the RESID database?,5,1.0,0.4,0.8,1.0,0.464
+3194,What is YESCARTA?,1,1.0,0.0,1.0,1.0,0.309
+3412,What is the function of the protein encoded by the gene NKCC2?,4,0.5,0.0,0.5,0.5,0.516
+539,Are integrins part of the extracellular matrix?,11,0.0,0.182,0.091,0.333,0.65
+2262,Do origins of replication close to yeast centromeres fire early or late?,7,0.429,0.429,0.429,1.0,0.786
+3057,Which cancer is associated with increased levels of Serum alpha fetoprotein (AFP) ?,5,0.6,0.0,0.6,0.5,0.488
+3895,What is known about the protein Curli?,3,0.667,0.0,0.333,1.0,0.488
+2576,Which algorithm has been proposed for efficient storage of WGS variant calls?,1,1.0,1.0,1.0,1.0,0.48
+61,Is c-met involved in the activation of the Akt pathway?,18,0.278,0.056,0.167,1.0,0.593
+3461,What are manifestations of the Saint's Triad?,9,0.556,0.556,0.556,1.0,0.709
+689,What states the second parity rule (PR2)?,11,0.455,0.455,0.455,1.0,0.478
+370,Is intense physical activity associated with longevity?,6,0.5,0.333,0.5,0.5,0.777
+3392,What is known about Opicinumab for multiple sclerosis?,3,1.0,1.0,1.0,1.0,0.766
+1091,In which genomic positions is the histone variant macroH2A enriched?,9,0.111,0.556,0.333,0.5,0.655
+1804,Is RASA2 involved in melanoma?,1,0.0,0.0,0.0,0.0,0.628
+4442,Where are the complexins expressed?,5,1.0,0.2,0.6,1.0,0.512
+4342,When did FDA approve the first B-cell maturation antigen-targeted CAR-T cell therapy?,2,0.5,0.5,0.5,1.0,0.647
+3667,What is the target of galcanezumab?,16,0.188,0.188,0.312,1.0,0.543
+1281,Is TNNI3K a cardiac-specific protein?,11,0.455,0.455,0.455,1.0,0.739
+4060,What is the cause of the Kleefstra syndrome?,5,0.8,0.4,0.8,1.0,0.653
+4286,What is the activity of a Oligosaccharyltransferases ?,5,1.0,0.8,1.0,1.0,0.521
+1534,What are the applications of a Dermaroller ?,3,0.667,0.667,0.667,1.0,0.552
+2820,What are the 3 main bacteria found in human milk?,1,1.0,1.0,1.0,1.0,0.636
+3658,What is the mechanism of action of rogaratinib?,3,1.0,0.0,1.0,1.0,0.438
+1399,What causes erucism?,9,0.556,0.222,0.444,1.0,0.424
+955,What is the relationship between nucleosomes and exons?,13,0.154,0.231,0.308,1.0,0.748
+2294,What is the relationship of fyn kinase and tau?,2,1.0,0.0,0.0,0.125,0.59
+2515,Which personality disorder is treated using dialectical behavior therapy?,18,0.278,0.278,0.278,1.0,0.737
+984,Which enzymes are involved in global genome nucleotide excision repair (GG-NER) in bacteria?,10,0.1,0.1,0.1,0.333,0.642
+3925,Are the major royal jelly proteins similar to the yellow proteins?,2,1.0,1.0,1.0,1.0,0.608
+1991,Which are the causes of the Koebner phenomenon?,34,0.147,0.147,0.147,1.0,0.603
+1290,which are the risk factors for sudden cardiac death in patients with hypertrophic cardiomyopathy?,21,0.143,0.143,0.143,1.0,0.773
+3158,What is a mitosome?,4,1.0,0.0,0.75,1.0,0.553
+1041,Which classes of endogenous retroelements are known to date?,3,0.0,0.0,0.333,0.25,0.447
+2141,Is osteocrin expressed exclusively in the bone?,4,1.0,0.75,0.75,1.0,0.701
+4619,Do we find bacteriophages in the gut?,5,0.4,0.4,0.4,1.0,0.612
+3965,Is co-loss of BRCA2-RB1 associated with better prognosis for prostate cancer patients?,1,1.0,1.0,1.0,1.0,0.738
+1237,Has the protein GFP been used in transgenesis for live protein imaging?,19,0.211,0.105,0.158,1.0,0.509
+3673,What cellular process is the protein clathrin involved in?,11,0.455,0.091,0.455,1.0,0.675
+82,List symptoms of the IFAP syndrome.,15,0.333,0.333,0.333,1.0,0.579
+2056,Is PUVA therapy indicated for eczema treatment?,18,0.278,0.278,0.278,1.0,0.691
+3586,What is gamma sterilization used for?,4,1.0,0.75,1.0,1.0,0.475
+4388,Describe bigPint,1,1.0,1.0,1.0,1.0,0.272
+3953,How many nucleotides long is the HOTAIR CNE?,1,0.0,0.0,0.0,0.0,0.479
+1871,Can NEECHAM Confusion Scale be used for evaluation of postoperative delirium?,21,0.238,0.238,0.238,1.0,0.855
+4106,Which R/Bioconductor package has been developed for gene expression signature searching?,1,1.0,0.0,1.0,1.0,0.646
+55,Mutation of which gene is implicated in the familial isolated pituitary adenoma?,33,0.152,0.152,0.152,1.0,0.79
+2344,Which retinal dystrophy related gene is targeted by the AAV2-hRPE65v2 drug?,1,0.0,0.0,0.0,0.0,0.782
+1679,What is the main mechanism by which human papillomavirus proteins E6 and E7 contribute to cell transformation?,14,0.357,0.286,0.357,1.0,0.724
+1876,Has small pox been eradicated from the world?,9,0.556,0.333,0.444,1.0,0.612
+3724,Which method is behind HipMCL?,1,1.0,0.0,1.0,0.5,0.426
+3012,Is pimavanserin effective for Parkinson's disease psychosis?,22,0.227,0.227,0.227,1.0,0.86
+2413,Which phase III clinical trials for rheumatoid arthritis involve baricitinib? (November 2017),3,0.333,0.667,0.667,0.333,0.764
+1456,Which molecule is targeted by Daratumumab?,12,0.167,0.25,0.25,1.0,0.593
+3112,Which Python tool has been developed for network-based stratification of tumor mutations?,1,1.0,1.0,1.0,1.0,0.902
+1011,Where does TDP43 localize in ALS neurons?,2,1.0,0.5,0.5,1.0,0.574
+1983,Which proteins form part of the NRD complex in S. cerevisiae?,4,1.0,0.25,0.5,1.0,0.579
+4159,What are the uses of Nirsevimab?,2,1.0,0.5,1.0,1.0,0.437
+3644,What is Nextflow?,1,1.0,1.0,1.0,1.0,0.467
+4334,What is the mechanism of action of Evinacumab?,16,0.312,0.062,0.312,1.0,0.455
+1612,Is physical performance influenced by thyroid hormone metabolism?,8,0.125,0.125,0.125,0.5,0.701
+552,Is zyxin a focal adhesion protein?,20,0.25,0.25,0.25,1.0,0.723
+1398,What is the most probable defect underlying triple negative breast cancer?,1,0.0,0.0,0.0,0.0,0.551
+2800,Is P. gingivalis bacteria found in brain?,2,0.0,0.5,0.0,0.0,0.549
+2857,Describe GeneCodeq,1,1.0,0.0,1.0,1.0,0.547
+2804,Are gut proteobacteria associated with inflammatory disease?,6,0.5,0.5,0.333,1.0,0.646
+2707,Which test is used for the definition of colour-blindness?,5,0.0,0.8,0.4,0.333,0.678
+483,Which is the molecular weight of the protein angiogenin?,9,0.556,0.222,0.444,1.0,0.623
+1130,Do DNA double-strand breaks play a causal role in carcinogenesis?,25,0.0,0.08,0.08,0.333,0.685
+937,Which G protein is essential in the formation and function of lamellipodia?,5,0.4,0.0,0.0,0.143,0.538
+260,Describe the mechanism of action of the LINX system for treatment of gastroesophageal reflux disease.,12,0.417,0.417,0.417,1.0,0.74
+2276,What is oclacitinib?,1,1.0,0.0,1.0,1.0,0.448
+3548,Which symptoms comprise Abdominal aortic aneurysm rupture Triad?,6,0.833,0.833,0.833,1.0,0.734
+4043,What is hypercapnia?,15,0.333,0.2,0.333,1.0,0.453
+2476,Can canagliflozin cause euglycemic diabetic ketoacidosis?,10,0.5,0.5,0.5,1.0,0.821
+277,Is apixaban effective for treatment of acute venous thromboembolism?,14,0.286,0.143,0.071,1.0,0.79
+2755,Is Baloxavir effective for influenza?,8,0.375,0.25,0.375,0.5,0.82
+2132,What is the mechanism of action of Romosozumab?,23,0.087,0.13,0.087,1.0,0.519
+4152,Are there sex differences in oncogenic mutational processes?,1,0.0,0.0,0.0,0.0,0.59
+1573,Describe clinical presentation of Parkinsonism with dementia of Guadeloupe syndrome.,8,0.5,0.625,0.625,1.0,0.746
+630,List angiocrine factors,6,0.833,0.0,0.333,0.5,0.498
+908,Is miR-126 involved in heart failure?,2,1.0,0.5,1.0,1.0,0.765
+2111,Does the TOP2B/TOP2A expression ratio affect the response to AML chemotherapy?,1,1.0,1.0,1.0,1.0,0.571
+3374,What is the function of the ISW1 and CHD1 remodellers in yeast chromatin?,2,0.5,0.5,0.5,0.2,0.723
+4193,Which gene is associated with response to abacavir?,1,1.0,1.0,1.0,1.0,0.566
+1979,Which disease is associated with mutations in SLC40A1 gene?,26,0.154,0.038,0.115,1.0,0.674
+3999,What is another name for the drug AMG334?,1,0.0,0.0,0.0,0.0,0.487
+4702,What is Luteolin?,30,0.167,0.167,0.167,1.0,0.635
+2339,How does Dst1 knock-out affect transcription in yeast?,9,0.556,0.111,0.333,1.0,0.628
+1210,What are the effects of homozygosity of EDNRB mutations in addition to Hirschsprung disease?,6,0.167,0.333,0.333,1.0,0.731
+3516,List the most common cancers after a radiation exposure?,6,0.167,0.167,0.167,0.2,0.616
+640,Which is the most common CFTR mutation in Caucasians?,10,0.5,0.3,0.4,1.0,0.624
+1212,List Pentalogy of Fallot.,6,0.833,0.667,0.833,1.0,0.401
+3524,Describe the Java Adverse Drug Event (JADE) tool,2,1.0,1.0,1.0,1.0,0.752
+1019,Which disease has been associated to a disruptive ALX1 protein?,9,0.444,0.0,0.222,0.5,0.581
+4608,Is Benralizumab effective for Chronic Spontaneous Urticaria?,4,0.75,0.75,0.75,1.0,0.72
+3921,Which method has been developed for detection of ATAC-seq or ChIP-seq signals with DNA methylation?,1,0.0,0.0,0.0,0.0,0.607
+2588,Are osteoclasts specialized in bone degradation?,5,0.6,0.4,0.4,1.0,0.58
+1386,What is the INSURE procedure in premature babies.,16,0.25,0.312,0.312,1.0,0.685
+4270,What is the mechanism of action of Etesevimab?,9,0.556,0.0,0.222,0.333,0.41
+1629,Which diseases have been associated with the PTPN22 620W allele?,9,0.556,0.333,0.556,1.0,0.652
+476,Is Rheumatoid Arthritis more common in men or women?,12,0.25,0.417,0.417,1.0,0.696
+3263,Are astrocytes part of the blood brain barrier?,2,1.0,1.0,1.0,1.0,0.617
+4492,List SLE-related autoantibodies.,5,1.0,0.6,0.8,1.0,0.736
+2744,What is the combined effect of Nfat and miR-25?,1,1.0,0.0,1.0,1.0,0.567
+3254,Which T-UCRs have been implicated in lung cancer?,2,0.5,0.5,0.5,1.0,0.613
+3873,List 3 conventional synthetic DMARDs.,3,0.667,0.333,0.667,1.0,0.492
+3029,List search engines used in proteomics.,4,0.75,0.5,1.0,1.0,0.635
+1971,Is golimumab effective for ulcerative colitis?,28,0.179,0.179,0.179,1.0,0.854
+1296,Which proteins are related to the loss of cell-cell adhesion during EMT (epithelial-mesenchymal transition)?,8,0.25,0.25,0.375,1.0,0.663
+3581,What is Perturb-seq?,1,0.0,0.0,0.0,0.0,0.3
+3021,What is the mechanism of action of tucatinib?,4,0.75,0.0,0.5,1.0,0.432
+4473,Which variables are included in the ALT-70 Score for cellulitis?,1,1.0,1.0,1.0,1.0,0.568
+1184,List the three most prevalent pathogenic species of Borrelia in Europe.,15,0.267,0.333,0.333,1.0,0.684
+966,What is the vibrational theory of olfaction?,2,1.0,0.5,1.0,1.0,0.366
+1881,What is the mechanism of action of Osimertinib?,17,0.235,0.059,0.176,1.0,0.448
+3315,What classes of drugs does Retapamulin belong to?,10,0.4,0.3,0.4,1.0,0.567
+1231,Is EZH2 associated with prostate cancer?,23,0.217,0.217,0.217,1.0,0.782
+2585,Can CD55 deficiency cause thrombosis?,10,0.5,0.4,0.4,1.0,0.58
+3318,What is chemokinesis?,6,0.833,0.167,0.667,1.0,0.465
+2886,What is the role of the Leucosporidium ice-binding protein,4,0.75,0.75,1.0,1.0,0.665
+3472,What does the boxed warning of pimavanserin say?,1,1.0,1.0,1.0,1.0,0.482
+1411,Is the ACE inhibitor indicated for lung cancer treatment?,2,1.0,0.5,1.0,1.0,0.591
+1687,What is CRISPRi?,8,0.625,0.125,0.5,1.0,0.408
+1409,Does Apolipoprotein E (ApoE) have anti-inflammatory activity?,3,0.667,0.0,0.0,0.143,0.711
+795,List common symptoms of patients with the DOORS syndrome.,1,0.0,0.0,0.0,0.0,0.741
+1944,What is the connection between furin and hepcidin?,8,0.625,0.5,0.625,1.0,0.526
+296,is intense physical activity associated with longevity ?,18,0.056,0.056,0.056,0.5,0.777
+9,List the human genes encoding for the dishevelled proteins?,9,0.111,0.0,0.111,0.25,0.535
+4617,Which resource is used for visualisation of non-covalent contacts?,1,1.0,1.0,1.0,1.0,0.715
+2647,What is a fibrocyte?,7,0.571,0.286,0.429,1.0,0.497
+3286,Which kinases are inhibited by Pyrotinib?,5,0.8,0.6,0.8,1.0,0.593
+179,What is a Caveolae?,12,0.417,0.417,0.417,1.0,0.468
+2087,To which disease does the loss of CD28 expression by liver-infiltrating T cells contribute?,1,1.0,1.0,1.0,1.0,0.642
+3212,What are acoustic reported genes used to detect?,1,0.0,0.0,1.0,0.333,0.531
+196,which mutations of phospholamban gene have been found to cause hypertrophic cardiomyopathy?,4,0.75,0.75,0.75,1.0,0.781
+1273,What is Cerebral Cavernous Malformation?,8,0.375,0.25,0.25,0.5,0.682
+1295,In which phase of cell cycle does  stress-induced transcription-associated mutagenesis (TAM) occur?,5,0.2,0.6,0.6,0.5,0.615
+2354,What is the mode of action of teriparatide?,11,0.455,0.455,0.364,1.0,0.547
+4475,"Is Acute Necrotizing Encephalopathy (ANE) which typically affects young, healthy children usually triggered by exposure to air pollution?",15,0.333,0.333,0.333,1.0,0.645
+4562,What percentage of human genes have no introns?,5,0.0,0.4,0.0,0.111,0.619
+1111,Name five popular  computer  programs used to identify genes in genomic sequences,26,0.192,0.154,0.192,1.0,0.637
+867,Are psammoma bodies characteristic to meningiomas?,16,0.312,0.312,0.312,1.0,0.698
+2398,What protein is the most common cause of hereditary  renal amyloidosis?,10,0.5,0.5,0.5,1.0,0.692
+657,List all reported treatment options for anxiety in autism spectrum disorder.,10,0.3,0.5,0.4,1.0,0.755
+4438,What does temsirolimus inhibit?,4,0.25,0.0,0.25,0.333,0.458
+328,Can sorafenib activate AMPK?,3,1.0,0.333,0.333,1.0,0.531
+1850,Describe Wellens' Syndrome.,18,0.278,0.278,0.278,1.0,0.569
+1141,What is DNAshape?,1,1.0,0.0,1.0,0.5,0.454
+3805,Which syndrome is caused by dysfunction of the ciliary ARMC9/TOGARAM1 protein?,2,0.5,0.5,0.5,1.0,0.605
+349,What is the oldest human sample analysed by paleontology proteomics?,5,0.0,0.4,0.2,0.5,0.579
+3575,What is the radiation-induced CD8 lymphocyte apoptosis (RILA) assay used for?,2,1.0,1.0,1.0,1.0,0.634
+2164,Which is the most common gene signature in Rheumatoid Arthritis patients?,17,0.235,0.0,0.176,0.5,0.726
+1744,Which is the primary protein component of Lewy bodies?,45,0.089,0.067,0.067,1.0,0.635
+3220,What is epitranscriptomics?,1,0.0,0.0,0.0,0.0,0.496
+2764,Which approach was used to diagnose a patient with Cutis Verticis Gyrata-Intellectual Disability (CVG-ID) syndrome?,1,1.0,1.0,1.0,1.0,0.817
+112,What kind of affinity purification would you use in order to isolate soluble lysosomal proteins?,11,0.455,0.273,0.364,1.0,0.594
+2998,What is Chrysophanol?,7,0.714,0.714,0.714,1.0,0.509
+2541,What is the link between psoriatic arthritis and depression,15,0.333,0.267,0.333,1.0,0.685
+3756,What does tsDMARD stand for?,11,0.273,0.0,0.182,0.5,0.347
+1968,Is infertility characteristic of individuals with Fanconi anemia?,13,0.077,0.077,0.077,1.0,0.646
+768,List available genetic multicolor cell labeling techiniques in Drosophila,3,0.667,1.0,0.667,1.0,0.644
+3770,Describe the mechanism of action of pitolisant.,21,0.19,0.238,0.19,1.0,0.469
+207,Does administration of triiodothyronine improve outcome following coronary artery bypass grafting?,12,0.25,0.417,0.417,1.0,0.786
+1826,Is the protein lefty an inhibitor of nodal?,5,1.0,0.2,0.8,1.0,0.524
+604,Has the fungus Ashbya gossypii got many nuclei that share cytoplasm?,15,0.333,0.333,0.333,1.0,0.657
+4167,What is the function of the Eyeless associated gene in Drosophila?,27,0.185,0.185,0.185,1.0,0.757
+3321,Is there a vaccine for rotavirus?,29,0.172,0.172,0.172,1.0,0.745
+3052,Is Netrin-1 a secreted protein?,6,0.833,0.833,0.833,1.0,0.597
+2281,Which yeast nucleosomes are preferentially marked by H2A.Z?,8,0.25,0.25,0.25,0.5,0.713
+3007,Can mitochondria be inherited by both parents in humans?,1,1.0,1.0,1.0,1.0,0.625
+1501,Have germline variants been associated to colorectal cancer?,9,0.333,0.444,0.444,1.0,0.699
+2720,What is myelin?,9,0.556,0.333,0.444,1.0,0.642
+4476,What is Waylivra?,1,1.0,0.0,1.0,0.5,0.338
+3123,Losigamone can be used for treatment of which disease?,11,0.455,0.182,0.455,1.0,0.537
+109,Does TGF-beta play a role in cardiac regeneration after myocardial infarction?,9,0.111,0.111,0.111,0.2,0.701
+508,Does cortical spreading depression appear in ischemic penumbra following ischemic stroke?,16,0.312,0.25,0.312,1.0,0.619
+1410,Which drugs acting via bradykinin system are effective for treatment of ACE-inhibitor-induced angioedema?,2,1.0,1.0,1.0,1.0,0.796
+3776,Is MAGE-A3 immunotherapeutic effective for non-small-cell lung cancer?,1,1.0,1.0,1.0,1.0,0.686
+318,Describe the mechanism of action of drisapersen,6,0.667,0.5,0.833,1.0,0.44
+4343,Describe the N6-methyladenosine RNA modification in AML,1,1.0,0.0,1.0,0.5,0.723
+52,Which signaling pathway does sonidegib inhibit?,8,0.25,0.125,0.125,0.25,0.547
+3764,What is the goal of the RadRAT calculator?,3,0.667,0.0,0.333,1.0,0.297
+3238,Do tumour-associated macrophages have a prognostic role in gliomas?,1,1.0,1.0,1.0,1.0,0.626
+3811,What is caused by de novo sox6 variants?,1,0.0,0.0,0.0,0.0,0.588
+4027,Explain the use of Radio Frequency Ablation as a treatment,35,0.143,0.143,0.143,1.0,0.713
+4079,What class of drugs frequently has muscle pain and other muscle toxicities such as mysositis and rhabdomyolysis as a side effect?,12,0.417,0.417,0.417,1.0,0.716
+1423,What are the breath test biomarkers of pulmonary tuberculosis,11,0.455,0.455,0.455,1.0,0.767
+117,Which are the common symptoms of Cushing's syndrome?,2,0.5,0.5,0.5,1.0,0.658
+2644,Which organ express and secretes the hormone FGF21?,2,1.0,0.5,0.5,1.0,0.53
+777,Which pituitary adenoma is common cause of infertility is women?,10,0.5,0.3,0.5,1.0,0.717
+742,Can mutations in Calmodulin cause ventricular fibrillation?,2,0.0,0.5,0.5,0.5,0.61
+1632,Where is the metaxin complex localized?,8,0.625,0.375,0.5,1.0,0.532
+3755,What is the function of the zelda transcription factor in D. melanogaster?,17,0.294,0.294,0.294,1.0,0.574
+1419,What is the prevalence of short QT syndrome?,5,1.0,0.6,0.8,1.0,0.668
+184,How could we infer functional associations from gene fusion events?,35,0.143,0.143,0.143,1.0,0.715
+3156,What are super-enhancers,1,1.0,0.0,1.0,0.25,0.603
+4311,Does bleomycin cause lung toxicity?,40,0.125,0.125,0.125,1.0,0.77
+963,Is STAT3 involved in EIF2AK2-dependent suppression of autophagy?,2,1.0,1.0,1.0,1.0,0.818
+1048,Which diseases are associated with Alu element insertion?,6,0.333,0.0,0.167,0.25,0.589
+4143,Where is the klotho protein primarily expressed in the body,32,0.156,0.156,0.156,1.0,0.763
+3292,What receptor is associated with the protein encoded by the Spätzle gene?,7,0.714,0.429,0.571,1.0,0.636
+301,Which oncogenes are able to induce cellular senescence?,16,0.25,0.062,0.25,1.0,0.705
+2351,What is masitinib an inhibitor of?,3,1.0,0.333,0.667,1.0,0.546
+4355,Is Mycobacterium abscessus a human pathogen?,4,1.0,0.5,1.0,1.0,0.577
+298,Can a given genotype exhibit opposite fitness effects (beneficial and detrimental) within the same environment?,3,0.667,0.333,1.0,1.0,0.506
+666,Name the major classes of small  non coding RNAs in mammalians?,2,0.5,0.5,0.5,0.5,0.627
+1791,Which diseases are involved in the severe cutaneous reactions (SCAR) spectrum?,31,0.161,0.161,0.161,1.0,0.667
+3390,Are multipotent adult progenitor cells effective for treatment of stroke?,1,1.0,1.0,1.0,1.0,0.741
+2766,Which cancer has the kynureninase pathway been associated to?,1,1.0,0.0,1.0,1.0,0.581
+4324,Which CD38 antibody has been shown to be effective for Lupus Erythematosus?,3,0.667,0.333,0.333,1.0,0.594
+898,Which gene is mutated in a subtype of arrhythmogenic right ventricular cardiomyopathy known as Naxos disease?,10,0.5,0.3,0.5,1.0,0.693
+4042,What protein is Otof gene encoding?,6,0.833,0.5,0.5,1.0,0.502
+2553,What is the association of circular RNA to breast cancer?,2,0.0,1.0,0.5,0.333,0.71
+3152,What is the function of the transcriptional co-activator p300?,2,1.0,0.5,0.5,1.0,0.579
+2204,Describe the applicability of Basset in the context of deep learning,1,1.0,1.0,1.0,1.0,0.476
+2284,Has IVIG been tested in clinical trials for the treatment of Alzheimer's disease?,1,1.0,0.0,1.0,0.333,0.722
+1493,Was modafinil tested for schizophrenia treatment?,31,0.161,0.161,0.161,1.0,0.748
+2502,What is craniosynostosis?,17,0.235,0.235,0.294,1.0,0.696
+2439,What is a potential side effect for Tymlos?,2,0.5,0.0,0.5,0.2,0.435
+4677,Is Ameloblastoma (AB) a benign tumor that never metastasizes?,8,0.375,0.25,0.25,1.0,0.709
+1436,Which anticancer drugs target human topoisomerase II?,19,0.053,0.158,0.053,1.0,0.694
+924,What are viral vectors used for in optogenetics?,23,0.217,0.13,0.217,1.0,0.632
+1907,What is the role of gamma-secreatase complex in Alzheimer's Disease?,25,0.16,0.12,0.2,1.0,0.663
+4260,Which disease is treated with Tebentafusp?,6,0.833,0.0,0.5,1.0,0.534
+2256,Is tretinoin effective for photoaging?,18,0.278,0.278,0.278,1.0,0.866
+3664,List types of cancer where TBC1 domain family member 16 (TBC1D16) is involved,3,0.667,0.0,0.667,1.0,0.593
+384,Is nintedanib effective for Idiopathic Pulmonary Fibrosis?,14,0.286,0.286,0.357,1.0,0.833
+115,Which pathological conditions are caused by mutations in the CYLD gene?,27,0.111,0.148,0.185,1.0,0.659
+360,Have thyronamines  effects on fat tissue?,12,0.333,0.083,0.417,1.0,0.595
+1114,Which protein complexes contain mitofilin?,10,0.5,0.1,0.4,0.5,0.584
+4054,What is the function of the stard10 protein?,3,1.0,1.0,1.0,1.0,0.507
+4526,What links immune response pathways to ALS?,10,0.3,0.3,0.4,1.0,0.73
+3892,"What protein complex is altered in ""Coffin-Siris syndrome""?",6,0.667,0.5,0.667,1.0,0.588
+4410,List the main protein families found in human tears?,4,0.0,0.25,0.0,0.111,0.53
+214,Are there focused databases from which you can retrieve gene expression data on renal disease?,8,0.125,0.125,0.125,1.0,0.613
+1147,ROSIER scale is used for which disorder?,9,0.556,0.111,0.333,1.0,0.429
+1905,What genes are drug targets for Fibrodysplasia Ossificans Progressiva (FOP)?,32,0.156,0.156,0.156,1.0,0.74
+385,What is the role of SERCA in diabetic cardiomyopathy?,12,0.417,0.25,0.417,1.0,0.619
+1454,What is the association between moon cycle and rupture risk of intracranial aneurysms?,1,1.0,1.0,1.0,1.0,0.816
+31,What are the outcomes of Renal sympathetic denervation?,9,0.556,0.556,0.556,1.0,0.671
+1703,What is the basic secondary structure of the variable domains of a typical antibody?,10,0.3,0.2,0.4,1.0,0.696
+3260,Can leuprorelin acetate be used as androgen deprivation therapy?,1,0.0,1.0,0.0,0.167,0.614
+916,What was the purpose of the FANTOM3 project?,3,0.667,0.333,0.667,1.0,0.374
+4249,What are the key characteristics of the syndrome caused by ANKRD17 loss-of-function variants?,1,0.0,0.0,0.0,0.0,0.577
+3887,What is SAR425899?,1,1.0,0.0,1.0,0.5,0.386
+3347,What is Taupathy?,2,1.0,0.0,1.0,1.0,0.517
+2708,Of what origin is the MCF-7 cell line?,4,0.25,0.0,0.25,0.333,0.475
+1873,Describe the applicability of Semantic MediaWiki in the case of FANTOM5,1,0.0,0.0,0.0,0.0,0.386
+3161,List targets of classical analgesics.,2,0.5,0.0,1.0,0.25,0.599
+634,Could Arimidex (anastrozole) cause hot flashes?,16,0.312,0.25,0.25,1.0,0.527
+2039,What is Behçet's disease,11,0.273,0.364,0.364,1.0,0.812
+852,Which proteins act as histone-like molecules in prokaryotes?,23,0.217,0.087,0.174,1.0,0.672
+2663,Is the petrous bone used in ancient DNA sampling?,5,0.8,0.6,0.6,1.0,0.642
+2228,Which enzyme is inhibited by ixazomib?,27,0.185,0.148,0.185,1.0,0.588
+4078,What is a foam cell?,6,0.5,0.167,0.167,1.0,0.416
+2560,Describe Achenbach’s syndrome.,5,0.8,0.6,0.8,1.0,0.698
+762,What is the effect of a defective CLN3 gene?,9,0.444,0.333,0.444,1.0,0.633
+1848,Is rucaparib used for ovarian cancer treatment?,12,0.167,0.083,0.167,0.25,0.828
+1860,Please list 3 diseases associated with the PIEZO2 gene.,5,0.8,0.4,0.6,1.0,0.629
+1178,Idarucizumab is an antidote of which drug?,5,0.0,0.0,0.0,0.111,0.683
+3803,Is Tcf3 associated with the Wnt pathway?,22,0.227,0.182,0.227,1.0,0.687
+2081,What is the Glasgow Coma score?,5,0.6,0.2,0.4,1.0,0.646
+1102,Is cocaine use associated with increased risk for intracerebral hemorrhage?,20,0.25,0.25,0.25,1.0,0.817
+1827,List drugs withdrawn from the market for cardiovascular adverse events.,15,0.267,0.267,0.333,1.0,0.633
+3154,How are gas vesicle proteins used in imaging?,4,0.0,0.75,0.5,0.333,0.654
+32,Which MAP kinase phosphorylates the transcription factor c-jun?,18,0.167,0.222,0.222,1.0,0.657
+194,Inhibition of which transporter is the mechanism of action of drug Canagliflozin?,15,0.067,0.2,0.133,1.0,0.588
+592,What is the genomic structure of the FAA (FANCA) gene?,1,1.0,1.0,1.0,1.0,0.574
+3502,What is ProSavin?,2,1.0,0.5,1.0,1.0,0.401
+1819,What disease is the drug aducanumab targeting?,4,0.0,0.0,0.0,0.0,0.691
+622,Neurostimulation of which nucleus is used for treatment of dystonia?,17,0.294,0.235,0.235,1.0,0.688
+474,What is the role of necroptosis in cancer therapy?,4,0.5,0.25,0.5,1.0,0.731
+4142,Where is corticosterone synthesized?,5,0.2,0.2,0.4,1.0,0.476
+4168,Are enhancers directional in their targeting of gene promoters?,2,0.0,0.0,0.0,0.0,0.666
+2270,Are there ultraconserved genomic regions in the budding yeast?,1,1.0,1.0,1.0,1.0,0.639
+1265,Are there any animal models for Niemann-Pick C1 disease?,16,0.312,0.312,0.312,1.0,0.524
+300,Is alternative splicing of apoptotic genes playing a role in the response to DNA or mitochondrial damage?,12,0.417,0.167,0.25,1.0,0.614
+3792,Is tocilizumab a csDMARD?,1,0.0,0.0,0.0,0.0,0.494
+3139,List 3 apoE mimetics.,2,1.0,0.0,1.0,1.0,0.429
+3429,Which company originally developed the drug Afrezza?,1,1.0,1.0,1.0,0.5,0.494
+4459,In what part of the body is the masseter muscle located?,19,0.211,0.263,0.263,1.0,0.57
+860,Is hypersensitivity to DNA crosslinking agents a hallmark of Fanconi anemia?,26,0.154,0.115,0.154,1.0,0.775
+2063,Is Melioidosis caused by the bacterium Burkholderia pseudomallei?,49,0.102,0.102,0.102,1.0,0.857
+3107,Which curated databases exist for spider-venom toxins?,3,0.667,1.0,1.0,1.0,0.803
+4381,What is the protein that is truncated to produce progerin?,26,0.192,0.077,0.154,1.0,0.587
+2894,What is ferroptosis?,5,1.0,0.2,0.8,1.0,0.708
+1122,Is there evidence for somatic mosaicism in Tuberous Sclerosis?,2,1.0,0.0,1.0,1.0,0.684
+423,What is the mode of inheritance of nemaline myopathy?,3,1.0,0.667,0.667,1.0,0.683
+3018,Which is the database of somatic mutations in normal cells?,1,1.0,1.0,1.0,1.0,0.735
+3239,Is TNF-α an activator of pancreatic stellate cells?,2,1.0,1.0,1.0,1.0,0.655
+645,When are itaconic acid levels elevated?,3,0.333,0.0,0.0,0.143,0.453
+2657,Are AAV vectors considered for the treatment of retinal dystrophies?,1,1.0,1.0,1.0,1.0,0.751
+3383,"AhR ligands are attractive drug targets for pharmaceutical development due to their induction of Cyp1a1, yes or no?",2,1.0,1.0,1.0,1.0,0.672
+192,What is the role of RhoA in bladder cancer?,5,1.0,0.8,0.8,1.0,0.712
+3840,Is fingolimod a drug or a pro-drug?,1,0.0,0.0,0.0,0.0,0.574
+3296,Which graph database is used by the Reactome graph database?,1,1.0,1.0,1.0,1.0,0.715
+235,"What is the causative agent of the ""Panama disease"" affecting bananas?",7,0.571,0.714,0.714,1.0,0.612
+791,When is the protein NFL a biomarker?,21,0.143,0.0,0.048,0.2,0.544
+3651,In which cell organelle is the SAF-A protein localized?,3,0.667,0.333,0.667,1.0,0.612
+4600,Is NfL (neurofilament light chain) a biomarker of neurodegeneration?,5,0.4,0.8,0.8,1.0,0.663
+2971,What is Burning Mouth Syndrome(BMS)?,25,0.16,0.04,0.12,1.0,0.894
+3037,Are there graph kernel libraries available implemented in JAVA?,1,1.0,1.0,1.0,1.0,0.612
+3661,List diseases that are caused by the Meningococcus B?,3,1.0,1.0,1.0,1.0,0.565
+771,Can PLN mutations lead to dilated cardiomyopathy?,17,0.235,0.294,0.294,1.0,0.763
+4258,Can FTO promote pancreatic cancer development?,1,1.0,0.0,1.0,1.0,0.515
+410,What is the role of deadenylases in the cell?,21,0.143,0.143,0.143,1.0,0.572
+2079,What is the role of peptide aptamers?,41,0.122,0.098,0.122,1.0,0.74
+674,Which are the mains risk factors of metabolic syndrome?,26,0.0,0.038,0.038,0.2,0.697
+828,Is muscle lim protein (MLP) involved in cardiomyopathies?,17,0.294,0.294,0.294,1.0,0.8
+2887,Is the enzyme ERAP2 associated with the disease birdshot chorioretinopathy?,2,0.5,0.5,0.5,1.0,0.641
+2912,Which disease can be classified with the Awaji Criteria?,26,0.192,0.0,0.115,0.5,0.486
+1060,List representatives of the major fungal hypoxanthine-adenine-guanine transporter families.,5,0.4,1.0,0.6,1.0,0.616
+1822,When did the polio vaccine becomes available?,3,0.667,0.667,1.0,1.0,0.68
+2781,Is Bobble head doll syndrome associated with hydrocephalus?,7,0.714,0.714,0.714,1.0,0.764
+3573,What is Scalp cirsoid aneurysms?,8,0.625,0.625,0.625,1.0,0.695
+2326,How may CTCF mediate splicing?,10,0.4,0.3,0.5,1.0,0.571
+1589,Has proteomics been used in the study of the dry eye syndrome?,5,0.8,0.8,0.8,1.0,0.699
+3314,What percentage of patients of nasopharyngeal carcinoma (NPC) develop recurrent disease?,7,0.429,0.429,0.571,1.0,0.538
+3847,What is the function of a protein degron?,11,0.182,0.182,0.091,1.0,0.624
+665,Has overexpression of sirtuins been reported to increase lifespan in budding yeast (Saccharomyces cerevisiae)?,4,0.5,0.5,1.0,1.0,0.694
+1655,Are ultraconserved elements depleted among copy number variants (CNVs)?,5,0.8,0.8,0.8,1.0,0.549
+312,"Why do we use ""N-terminal proteomics""?",6,0.5,0.167,0.167,1.0,0.628
+4064,Describe LowMACA,1,1.0,0.0,1.0,1.0,0.265
+161,How do histone methyltransferases cause histone modification?,25,0.12,0.08,0.16,1.0,0.699

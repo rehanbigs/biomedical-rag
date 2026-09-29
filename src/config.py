@@ -53,12 +53,18 @@ LLM_TOKENS_PER_MINUTE = int(os.getenv("LLM_TOKENS_PER_MINUTE", "7000"))
 CANDIDATES_K = 50       # each retriever returns this many before fusion
 FINAL_K = 5             # passages that go into the prompt
 RRF_K = 60              # Reciprocal Rank Fusion constant (from the original paper)
+# BM25 beat dense head-to-head on this corpus (311 vs 84 questions), so its
+# ranking counts 1.5x in the fusion. Chosen by the ablation in eval_retrieval.py.
+RRF_WEIGHT_DENSE = 1.0
+RRF_WEIGHT_BM25 = 1.5
 BM25_K1 = 1.5           # term-frequency saturation
 BM25_B = 0.75           # document-length normalisation strength
 
 # --- Guardrails (Stage 5) ---
 MAX_QUESTION_CHARS = 500        # longer inputs are rejected before any model call
-MIN_DENSE_SCORE = 0.30          # best cosine below this -> "not in my corpus", no LLM call
+# Best cosine below this -> "not in my corpus", no LLM call. Calibrated in
+# eval_retrieval.py: wrongly refuses 5/707 real questions, catches 6/8 off-topic.
+MIN_DENSE_SCORE = 0.30
 INJECTION_THRESHOLD = 0.50      # prompt-guard score above this -> block
 
 # --- API auth (Stage 9). Override JWT_SECRET in .env for anything real. ---

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biomedical RAG</title>
+<link rel="icon" href="data:,">
+<style>
+  :root {
+    --bg: #f7f7f8; --panel: #ffffff; --text: #1f2328; --muted: #656d76; --border: #d8dee4;
+    --accent: #0f6e56; --accent-soft: #e6f2ee; --user: #eef1f5; --warn: #9a6700; --warn-soft: #fff8e1;
+    --bad: #b42318; --bad-soft: #fdecea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115; --panel: #171a21; --text: #e6e8eb; --muted: #9aa3ad; --border: #2b313b;
+      --accent: #4cc3a0; --accent-soft: #15322b; --user: #222833; --warn: #e3b341; --warn-soft: #2e2611;
+      --bad: #ff8a80; --bad-soft: #3a1c1a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; border-bottom: 1px solid var(--border); background: var(--panel); }
+  header h1 { font-size: 16px; margin: 0; font-weight: 600; }
+  header .who { color: var(--muted); font-size: 13px; display: flex; gap: 12px; align-items: center; }
+  button, select, input, textarea { font: inherit; color: inherit; }
+  button { cursor: pointer; border: 1px solid var(--border); background: var(--panel); border-radius: 8px; padding: 6px 12px; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button:disabled { opacity: .5; cursor: default; }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 16px 160px; }
+
+  /* login */
+  #login { max-width: 360px; margin: 12vh auto; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 28px; }
+  #login h2 { margin: 0 0 4px; font-size: 20px; }
+  #login p { margin: 0 0 20px; color: var(--muted); font-size: 14px; }
+  #login label { display: block; font-size: 13px; color: var(--muted); margin: 12px 0 4px; }
+  #login input { width: 100%; padding: 9px 11px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); }
+  #login button { width: 100%; margin-top: 20px; padding: 10px; }
+  .err { color: var(--bad); font-size: 13px; margin-top: 10px; min-height: 18px; }
+
+  /* chat */
+  .empty { text-align: center; color: var(--muted); margin-top: 10vh; }
+  .empty h2 { color: var(--text); font-weight: 600; }
+  .examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 24px; text-align: left; }
+  .examples button { text-align: left; padding: 12px; border-radius: 10px; color: var(--text); }
+  .msg { margin: 18px 0; }
+  .msg.user .bubble { background: var(--user); margin-left: auto; max-width: 80%; width: fit-content; border-radius: 14px; padding: 10px 14px; white-space: pre-wrap; }
+  .msg.bot .bubble { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
+  .answer { white-space: pre-wrap; }
+  .cite { display: inline-block; font-size: 11px; font-weight: 600; color: var(--accent); background: var(--accent-soft); border-radius: 6px; padding: 0 5px; margin: 0 1px; cursor: pointer; vertical-align: 1px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .badge { font-size: 12px; border-radius: 999px; padding: 2px 9px; background: var(--user); color: var(--muted); }
+  .badge.ok { background: var(--accent-soft); color: var(--accent); }
+  .badge.warn { background: var(--warn-soft); color: var(--warn); }
+  .badge.bad { background: var(--bad-soft); color: var(--bad); }
+  details { margin-top: 12px; border-top: 1px solid var(--border); padding-top: 10px; }
+  summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+  .source { margin-top: 10px; padding: 10px 12px; border-radius: 8px; background: var(--bg); font-size: 13.5px; border: 1px solid transparent; }
+  .source.hl { border-color: var(--accent); }
+  .source b { color: var(--accent); }
+  .meta { color: var(--muted); font-size: 12px; margin-top: 8px; }
+  .disclaimer { color: var(--muted); font-size: 12px; margin-top: 8px; font-style: italic; }
+
+  /* composer */
+  #composer { position: fixed; left: 0; right: 0; bottom: 0; background: linear-gradient(transparent, var(--bg) 30%); padding: 24px 16px 18px; }
+  #composer form { max-width: 820px; margin: 0 auto; display: flex; gap: 8px; align-items: flex-end; background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 8px; }
+  #composer textarea { flex: 1; border: 0; outline: 0; resize: none; background: transparent; padding: 8px; max-height: 160px; }
+  #composer select { border: 1px solid var(--border); border-radius: 8px; background: var(--bg); padding: 6px; font-size: 13px; }
+  .hint { max-width: 820px; margin: 6px auto 0; color: var(--muted); font-size: 12px; text-align: center; }
+  .typing { color: var(--muted); font-style: italic; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Biomedical RAG <span style="color:var(--muted);font-weight:400">· answers from 40k research passages, with citations</span></h1>
+  <div class="who" id="who" hidden><span id="whoName"></span><button id="logout">Log out</button></div>
+</header>
+
+<!-- Login: calls POST /token (OAuth2 password flow) and keeps the JWT in memory only. -->
+<section id="login">
+  <h2>Sign in</h2>
+  <p>Demo users: <code>researcher</code> / <code>researcher-pass</code></p>
+  <form id="loginForm">
+    <label for="u">Username</label><input id="u" value="researcher" autocomplete="username">
+    <label for="p">Password</label><input id="p" type="password" autocomplete="current-password">
+    <button class="primary" type="submit">Sign in</button>
+    <div class="err" id="loginErr"></div>
+  </form>
+</section>
+
+<main id="chat" hidden>
+  <div class="empty" id="empty">
+    <h2>Ask a biomedical research question</h2>
+    <div>Answers come only from the corpus, and every claim cites its passage.</div>
+    <div class="examples" id="examples"></div>
+  </div>
+  <div id="log"></div>
+</main>
+
+<div id="composer" hidden>
+  <form id="askForm">
+    <textarea id="q" rows="1" placeholder="e.g. What is the mode of inheritance of nemaline myopathy?"></textarea>
+    <select id="mode" title="retriever">
+      <option value="hybrid">hybrid</option><option value="bm25">bm25</option><option value="dense">dense</option>
+    </select>
+    <button class="primary" id="send" type="submit">Ask</button>
+  </form>
+  <div class="hint">Enter to send · Shift+Enter for a new line · not medical advice</div>
+</div>
+
+<script>
+// The token lives in a JS variable, not localStorage: a page reload logs you out,
+// but a script injected into the page can't read a token that was never persisted.
+let token = null;
+const $ = (id) => document.getElementById(id);
+
+const EXAMPLES = [
+  "Which bacteria caused plague?",
+  "Does TRIM37 gene mutation cause Mulibrey nanism?",
+  "Please list 3 diseases associated with the PIEZO2 gene.",
+  "What is known about Opicinumab for multiple sclerosis?",
+];
+for (const ex of EXAMPLES) {
+  const b = document.createElement("button");
+  b.textContent = ex;
+  b.onclick = () => { $("q").value = ex; ask(); };
+  $("examples").appendChild(b);
+}
+
+$("loginForm").onsubmit = async (e) => {
+  e.preventDefault();
+  $("loginErr").textContent = "";
+  const body = new URLSearchParams({ username: $("u").value, password: $("p").value });
+  const r = await fetch("/token", { method: "POST", body });     // form-encoded, as OAuth2 requires
+  if (!r.ok) { $("loginErr").textContent = "Incorrect username or password."; return; }
+  token = (await r.json()).access_token;
+  $("whoName").textContent = $("u").value;
+  $("login").hidden = true; $("chat").hidden = false; $("composer").hidden = false; $("who").hidden = false;
+  $("q").focus();
+};
+
+$("logout").onclick = async () => {
+  if (token) await fetch("/logout", { method: "POST", headers: { Authorization: "Bearer " + token } });
+  location.reload();
+};
+
+$("q").addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); ask(); }
+});
+$("q").addEventListener("input", () => { $("q").style.height = "auto"; $("q").style.height = $("q").scrollHeight + "px"; });
+$("askForm").onsubmit = (e) => { e.preventDefault(); ask(); };
+
+function bubble(cls) {
+  const wrap = document.createElement("div");
+  wrap.className = "msg " + cls;
+  const b = document.createElement("div");
+  b.className = "bubble";
+  wrap.appendChild(b);
+  $("log").appendChild(wrap);
+  window.scrollTo(0, document.body.scrollHeight);
+  return b;
+}
+
+function badge(text, kind) {
+  const s = document.createElement("span");
+  s.className = "badge " + (kind || "");
+  s.textContent = text;
+  return s;
+}
+
+// Render answer text with [123, 456] turned into clickable citation chips.
+// Built with text nodes only (never innerHTML), so model output can't inject HTML/JS (XSS).
+function renderAnswer(container, text, onCite) {
+  const re = /\[(\d+(?:\s*,\s*\d+)*)\]/g;
+  let last = 0, m;
+  while ((m = re.exec(text))) {
+    container.appendChild(document.createTextNode(text.slice(last, m.index)));
+    for (const id of m[1].split(",").map((s) => s.trim())) {
+      const c = document.createElement("span");
+      c.className = "cite"; c.textContent = id; c.title = "show passage " + id;
+      c.onclick = () => onCite(id);
+      container.appendChild(c);
+    }
+    last = re.lastIndex;
+  }
+  container.appendChild(document.createTextNode(text.slice(last)));
+}
+
+async function ask() {
+  const question = $("q").value.trim();
+  if (!question || !token) return;
+  $("empty").hidden = true;
+  $("q").value = ""; $("q").style.height = "auto";
+  $("send").disabled = true;
+  bubble("user").textContent = question;
+  const b = bubble("bot");
+  b.innerHTML = '<span class="typing">Searching 40,181 passages and writing an answer…</span>';
+
+  let r;
+  try {
+    r = await fetch("/ask", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Authorization: "Bearer " + token },
+      body: JSON.stringify({ question, mode: $("mode").value, k: 5 }),
+    });
+  } catch (err) {
+    b.textContent = "Network error: is the server running?"; $("send").disabled = false; return;
+  }
+  $("send").disabled = false;
+  b.textContent = "";
+
+  if (r.status === 401) { b.textContent = "Your session expired. Reload the page and sign in again."; return; }
+  if (r.status === 429) { b.textContent = `Rate limit reached. Try again in ${r.headers.get("Retry-After")} s.`; return; }
+  if (r.status === 422) { b.textContent = "That input isn't valid (empty, or over 2,000 characters)."; return; }
+  if (!r.ok) { b.textContent = "The answer service is unavailable right now. Try again shortly."; return; }
+
+  const d = await r.json();
+  const ans = document.createElement("div");
+  ans.className = "answer";
+  b.appendChild(ans);
+
+  const sources = document.createElement("details");
+  const sourceEls = {};
+  if (d.citations.length) {
+    const s = document.createElement("summary");
+    s.textContent = `Sources (${d.citations.length})`;
+    sources.appendChild(s);
+    for (const c of d.citations) {
+      const el = document.createElement("div");
+      el.className = "source";
+      const t = document.createElement("b"); t.textContent = "[" + c.id + "] ";
+      el.appendChild(t);
+      el.appendChild(document.createTextNode(c.snippet.replace(/\s+/g, " ") + "…"));
+      sources.appendChild(el);
+      sourceEls[c.id] = el;
+    }
+  }
+  renderAnswer(ans, d.answer, (id) => {
+    sources.open = true;
+    Object.values(sourceEls).forEach((e) => e.classList.remove("hl"));
+    if (sourceEls[id]) { sourceEls[id].classList.add("hl"); sourceEls[id].scrollIntoView({ block: "nearest", behavior: "smooth" }); }
+  });
+
+  const badges = document.createElement("div");
+  badges.className = "badges";
+  if (d.blocked_reason && d.blocked_reason !== "off_topic_low_relevance") badges.appendChild(badge("blocked: " + d.blocked_reason.replaceAll("_", " "), "bad"));
+  else if (d.blocked_reason) badges.appendChild(badge("off-topic: no LLM call made", "warn"));
+  else if (d.refused) badges.appendChild(badge("refused: not in the passages", "warn"));
+  else badges.appendChild(badge(`${d.citations.length} cited passage${d.citations.length === 1 ? "" : "s"}`, "ok"));
+  if (d.cache) badges.appendChild(badge("cache: " + d.cache, "ok"));
+  for (const f of d.flags) if (!f.startsWith("top_dense_score")) badges.appendChild(badge(f.replaceAll("_", " "), f.startsWith("pii") ? "warn" : ""));
+  b.appendChild(badges);
+
+  if (d.citations.length) b.appendChild(sources);
+
+  const t = d.timings_ms || {};
+  const parts = Object.entries(t).map(([k, v]) => `${k.replace("_", " ")} ${Math.round(v)} ms`);
+  if (parts.length && !d.cache) {
+    const meta = document.createElement("div");
+    meta.className = "meta";
+    meta.textContent = parts.join(" · ") + ` · retriever: ${$("mode").value}`;
+    b.appendChild(meta);
+  }
+  const disc = document.createElement("div");
+  disc.className = "disclaimer";
+  disc.textContent = d.disclaimer;
+  b.appendChild(disc);
+  window.scrollTo(0, document.body.scrollHeight);
+}
+</script>
+</body>
+</html>

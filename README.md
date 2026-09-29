@@ -125,13 +125,14 @@ Evaluate:
 ```bash
 python src/eval_retrieval.py     # 707 questions, ~1 min, no LLM calls
 python src/eval_answers.py       # 50 questions + guardrail suite, LLM judge
-pytest -q tests                  # 40 unit tests, no network needed
+pytest -q tests                  # 41 unit tests, no network needed
 ```
 
 ## Run the API
 
 ```bash
 uvicorn app:app --app-dir src --port 8000
+# Chat UI:    http://localhost:8000/      → sign in as researcher / researcher-pass
 # Swagger UI: http://localhost:8000/docs  → Authorize as researcher / researcher-pass
 
 TOKEN=$(curl -s -X POST localhost:8000/token -d "username=researcher&password=researcher-pass" | python -c "import sys,json;print(json.load(sys.stdin)['access_token'])")
@@ -182,6 +183,7 @@ docker run --env-file .env -v "$PWD/data:/app/data" -p 8000:8000 biomedical-rag
 | `src/ratelimit.py` | 9 | Per-user token bucket |
 | `src/semantic_cache.py` | 9 | Exact + semantic answer cache |
 | `src/app.py` | 9 | FastAPI service |
+| `src/static/index.html` | 9 | ChatGPT-style chat page (plain HTML + JS client of the API) |
 | `tests/` | — | Unit tests (no network) |
 | `docs/WALKTHROUGH.md` | — | Study guide |
 | `notes/` | — | Baseline and before/after examples |

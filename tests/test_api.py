@@ -48,6 +48,12 @@ def token(client, user="researcher", pw="researcher-pass", scope=None):
     return {"Authorization": f"Bearer {r.json()['access_token']}"}
 
 
+def test_chat_page_is_served(client):
+    r = client.get("/")
+    assert r.status_code == 200 and "text/html" in r.headers["content-type"]
+    assert "/token" in r.text and "/ask" in r.text
+
+
 def test_health_is_public(client):
     assert client.get("/health").json() == {"status": "ok"}
     assert client.get("/ready").status_code == 200

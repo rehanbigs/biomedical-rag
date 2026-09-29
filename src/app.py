@@ -40,10 +40,11 @@ import time
 import uuid
 from collections import Counter, deque
 from contextlib import asynccontextmanager
+from pathlib import Path
 from typing import Literal
 
 from fastapi import Depends, FastAPI, HTTPException, Request, Security, status
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.security import OAuth2PasswordRequestForm
 from pydantic import BaseModel, Field
 
@@ -123,6 +124,15 @@ class AskResponse(BaseModel):
 
 
 # ---------------------------------------------------------------- endpoints
+STATIC_DIR = Path(__file__).resolve().parent / "static"
+
+
+@app.get("/", include_in_schema=False)
+def chat_ui():
+    """A ChatGPT-style page. It's plain HTML+JS that calls /token and /ask like any other client."""
+    return FileResponse(STATIC_DIR / "index.html")
+
+
 @app.get("/health", tags=["ops"])
 def health():
     return {"status": "ok"}

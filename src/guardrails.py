@@ -73,6 +73,7 @@ INJECTION_PATTERNS = re.compile(
 )
 
 CITATION_RE = re.compile(r"\[(\d+(?:\s*,\s*\d+)*)\]")
+REFUSAL_RE = re.compile(r"\s*I (?:don't|do not|don’t) know based on the provided passages\.?", re.IGNORECASE)
 
 
 @dataclass
@@ -149,12 +150,19 @@ def check_output(raw_answer: str, allowed_ids: list[int]) -> OutputCheck:
             answer = re.sub(rf"\s*\[{pid}\]", "", answer)
         log.warning("model cited ids it was never given: %s", sorted(set(invalid)))
 
-    is_refusal = "don't know" in answer.lower() or "do not know" in answer.lower()
-    if is_refusal:
-        return OutputCheck(REFUSAL, [], True, flags)
+    has_refusal = bool(REFUSAL_RE.search(answer))
     if not cited:
-        flags.append("ungrounded_answer_blocked")
+        if not has_refusal:
+            flags.append("ungrounded_answer_blocked")
         return OutputCheck(REFUSAL, [], True, flags)
+
+    # Found in evaluation: the model sometimes gives a correct, cited answer and
+    # THEN appends the refusal sentence. An earlier version of this guard saw
+    # "don't know" anywhere and discarded the whole answer (2 good answers lost
+    # out of 50). Now: valid citations win, and the stray refusal is removed.
+    if has_refusal:
+        answer = REFUSAL_RE.sub(" ", answer).strip()
+        flags.append("trailing_refusal_stripped")
 
     unique = list(dict.fromkeys(cited))          # de-duplicate, keep first-cited order
     return OutputCheck(answer, unique, False, flags)

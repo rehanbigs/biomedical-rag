@@ -1,0 +1,19 @@
+{
+  "n_questions": 50,
+  "answered": 48,
+  "refusal_rate": 0.04,
+  "faithfulness": 0.962,
+  "answer_relevancy": 0.803,
+  "correctness_vs_reference": 0.771,
+  "citation_validity": 0.98,
+  "cited_passages_in_gold": 0.877,
+  "refused_with_gold_in_top5": 0,
+  "judge_errors": 0,
+  "llm_latency_p50_ms": 460,
+  "llm_latency_p95_ms": 2262,
+  "seed": 42,
+  "guardrail_cases_passed": "12/13",
+  "usage": "meta-llama/llama-prompt-guard-2-86m: 0 API calls, 57 cache hits, 0 prompt + 0 completion tokens\nqwen/qwen3.8-27b: 0 API calls, 54 cache hits, 0 prompt + 0 completion tokens\nopenai/gpt-oss-20b: 4 API calls, 92 cache hits, 4,047 prompt + 1,222 completion tokens",
+  "latency_note": "from the first (uncached) run; reruns replay cached responses",
+  "first_run_usage": "meta-llama/llama-prompt-guard-2-86m: 55 API calls, 2 cache hits, 896 prompt + 0 completion tokens\nqwen/qwen3.8-27b: 53 API calls, 1 cache hits, 94,931 prompt + 5,574 completion tokens\nopenai/gpt-oss-20b: 92 API calls, 0 cache hits, 106,271 prompt + 33,841 completion tokens"
+}

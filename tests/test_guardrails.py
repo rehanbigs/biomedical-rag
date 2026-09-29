@@ -58,6 +58,15 @@ def test_no_citation_no_claim():
     assert out.refused and out.answer == REFUSAL and "ungrounded_answer_blocked" in out.flags
 
 
+def test_cited_answer_with_trailing_refusal_is_kept():
+    # Regression test for a bug found in evaluation: a correct cited answer
+    # followed by the refusal sentence used to be thrown away entirely.
+    raw = "Erdafitinib is an FGFR inhibitor [11].\n\nI don't know based on the provided passages."
+    out = check_output(raw, [11])
+    assert not out.refused and out.citations == [11]
+    assert "don't know" not in out.answer and "trailing_refusal_stripped" in out.flags
+
+
 def test_explicit_refusal_passes_through():
     out = check_output("I don't know based on the provided passages.", [11])
     assert out.refused and not out.flags

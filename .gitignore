@@ -24,3 +24,6 @@ venv/
 .vscode/
 .idea/
 .DS_Store
+
+# --- Local browser-automation screenshots ---
+.playwright-mcp/

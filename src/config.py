@@ -72,3 +72,13 @@ JWT_SECRET = os.getenv("JWT_SECRET", "dev-only-change-me")
 JWT_ALGORITHM = "HS256"
 ACCESS_TOKEN_MINUTES = 30
 RATE_LIMIT_PER_MINUTE = int(os.getenv("RATE_LIMIT_PER_MINUTE", "10"))
+
+# --- Fail fast in production. The defaults above exist so the project runs
+# out of the box locally; a public deployment running with them would accept
+# forged tokens (anyone can sign a JWT with "dev-only-change-me") and a
+# guessable admin password. Refuse to boot instead of serving insecurely.
+APP_ENV = os.getenv("APP_ENV", "dev")
+if APP_ENV == "production":
+    _missing = [n for n in ("GROQ_API_KEY", "JWT_SECRET", "ADMIN_PASSWORD") if not os.getenv(n)]
+    if _missing:
+        raise RuntimeError(f"APP_ENV=production but {_missing} not set; refusing to start with dev defaults")

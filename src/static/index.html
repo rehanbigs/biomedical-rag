@@ -79,10 +79,10 @@
 <!-- Login: calls POST /token (OAuth2 password flow) and keeps the JWT in memory only. -->
 <section id="login">
   <h2>Sign in</h2>
-  <p>Demo users: <code>researcher</code> / <code>researcher-pass</code></p>
+  <p>Public demo account (pre-filled, "ask" scope only, rate-limited): <code>researcher</code> / <code>researcher-pass</code></p>
   <form id="loginForm">
     <label for="u">Username</label><input id="u" value="researcher" autocomplete="username">
-    <label for="p">Password</label><input id="p" type="password" autocomplete="current-password">
+    <label for="p">Password</label><input id="p" type="password" value="researcher-pass" autocomplete="current-password">
     <button class="primary" type="submit">Sign in</button>
     <div class="err" id="loginErr"></div>
   </form>

@@ -22,7 +22,11 @@ LOC=${LOC:-uaenorth}
 RG=biomedical-rag-rg
 ENV_NAME=biomedical-rag-env
 APP=biomedical-rag
-REPO=rehanbigs/biomedical-rag
+# The subject GitHub puts in this repo's OIDC tokens. The repo uses immutable
+# subjects, which add the numeric owner and repo IDs so a later account or repo
+# with the same name can't match. Print the exact prefix with:
+#   gh api repos/rehanbigs/biomedical-rag/actions/oidc/customization/sub
+SUBJECT_PREFIX=${SUBJECT_PREFIX:-repo:rehanbigs@116784666/biomedical-rag@1444556757}
 
 echo "== providers and CLI extension"
 az provider register -n Microsoft.App --wait
@@ -55,7 +59,7 @@ done
 az ad app federated-credential create --id "$APPID" -o none --parameters "{
   \"name\": \"github-main\",
   \"issuer\": \"https://token.actions.githubusercontent.com\",
-  \"subject\": \"repo:$REPO:ref:refs/heads/main\",
+  \"subject\": \"$SUBJECT_PREFIX:ref:refs/heads/main\",
   \"audiences\": [\"api://AzureADTokenExchange\"]
 }" 2>/dev/null || echo "   (federated credential already exists)"
 

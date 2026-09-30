@@ -23,8 +23,13 @@ WORKDIR /app
 #    inputs change. requirements.txt changes rarely and src/ changes all the
 #    time, so copying requirements alone means code edits don't trigger a
 #    10-minute reinstall. CPU torch first, so pip doesn't pull the multi-GB CUDA build.
+#    pip is upgraded (and pinned) first: the pip 23.0.1 that ships with
+#    python:3.10-slim rejects the PyTorch index's wheels for typing-extensions
+#    over a name-spelling mismatch, falls back to building from source, and
+#    fails because that index has no flit_core. Newer pip accepts the wheels.
 COPY requirements.txt .
-RUN pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu \
+RUN pip install pip==26.3 \
+ && pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu \
  && pip install -r requirements.txt
 
 # 2) Bake in the embedding model and dataset, so container start-up never
